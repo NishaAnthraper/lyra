@@ -72,6 +72,8 @@ ${mode(1)}
 @theme inline {
 ${lines(colorRoles.map((name) => [`--color-${name}`, `var(--${name})`]))}
   --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - (var(--radius-lg) - var(--radius-md)));
+  --radius-sm: calc(var(--radius) - (var(--radius-lg) - var(--radius-sm)));
   --font-sans: var(--font-family-sans), ui-sans-serif, system-ui, sans-serif;
   --text-sm: var(--font-size-sm);
   --text-sm--line-height: var(--font-leading-5);

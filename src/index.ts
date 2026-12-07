@@ -1,1 +1,7 @@
 export { Button, type ButtonProps } from "./components/button"
+export { Checkbox, type CheckboxProps } from "./components/checkbox"
+export { Input, type InputProps } from "./components/input"
+export { Label, type LabelProps } from "./components/label"
+export { Radio, RadioGroup, type RadioProps, type RadioGroupProps } from "./components/radio"
+export { Switch, type SwitchProps } from "./components/switch"
+export { Textarea, type TextareaProps } from "./components/textarea"

@@ -62,6 +62,10 @@ const pairs = [
   ["sidebar-foreground", "sidebar-background", 4.5],
   ["sidebar-primary-foreground", "sidebar-primary", 4.5],
   ["sidebar-accent-foreground", "sidebar-accent", 4.5],
+  ["destructive", "background", 4.5], // error message
+  ["primary", "background", 3], // checkbox and radio edge
+  ["background", "primary", 3], // switch knob, on
+  ["background", "input", 3], // switch knob, off
   ["ring", "background", 3],
   ["input", "background", 3],
   ["border", "background", 3],
@@ -71,6 +75,7 @@ const pairs = [
 const known = {
   "input on background": "OI-01",
   "border on background": "OI-01",
+  "background on input": "OI-01",
   "light: muted-foreground on muted": "OI-03",
 }
 
