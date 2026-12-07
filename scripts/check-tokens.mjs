@@ -64,6 +64,7 @@ const pairs = [
   ["primary", "background", 3], // checkbox and radio edge
   ["background", "primary", 3], // switch knob, on
   ["background", "input", 3], // switch knob, off
+  ["primary", "secondary", 3], // progress fill against its track
   ["ring", "background", 3],
   ["input", "background", 3],
   ["border", "background", 3],
