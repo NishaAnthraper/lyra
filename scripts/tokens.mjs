@@ -68,7 +68,7 @@ ${lines(colorRoles.map((name) => [`--color-${name}`, `var(--${name})`]))}
   --radius-sm: calc(var(--radius) - (var(--radius-lg) - var(--radius-sm)));
   --font-sans: var(--font-family-sans), ui-sans-serif, system-ui, sans-serif;
 ${lines(
-  Object.entries({ xs: 4, sm: 5, base: 6, xl: 7 }).flatMap(([size, leading]) => [
+  Object.entries({ xs: 4, sm: 5, base: 6, lg: 7, xl: 7 }).flatMap(([size, leading]) => [
     [`--text-${size}`, `var(--font-size-${size})`],
     [`--text-${size}--line-height`, `var(--font-leading-${leading})`],
   ]),

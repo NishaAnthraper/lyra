@@ -575,6 +575,10 @@
     "destructive-hover": [
       "{color/red/700}",
       "#ff6467e5"
+    ],
+    "overlay": [
+      "#00000080",
+      "#00000080"
     ]
   },
   "Effects": {

@@ -477,6 +477,7 @@
   --sidebar-ring: var(--primary);
   --primary-hover: var(--color-blue-700);
   --destructive-hover: var(--color-red-700);
+  --overlay: #00000080;
 }
 
 /* Theme: dark */
@@ -517,6 +518,7 @@
   --sidebar-ring: var(--primary);
   --primary-hover: #51a2ffe5;
   --destructive-hover: #ff6467e5;
+  --overlay: #00000080;
 }
 
 /* Lets Tailwind classes such as bg-primary use the tokens above. */
@@ -555,6 +557,7 @@
   --color-sidebar-ring: var(--sidebar-ring);
   --color-primary-hover: var(--primary-hover);
   --color-destructive-hover: var(--destructive-hover);
+  --color-overlay: var(--overlay);
   --radius-lg: var(--radius);
   --radius-md: calc(var(--radius) - (var(--radius-lg) - var(--radius-md)));
   --radius-sm: calc(var(--radius) - (var(--radius-lg) - var(--radius-sm)));
@@ -565,6 +568,8 @@
   --text-sm--line-height: var(--font-leading-5);
   --text-base: var(--font-size-base);
   --text-base--line-height: var(--font-leading-6);
+  --text-lg: var(--font-size-lg);
+  --text-lg--line-height: var(--font-leading-7);
   --text-xl: var(--font-size-xl);
   --text-xl--line-height: var(--font-leading-7);
   --shadow-2xs: 0px 1px 0px 0px #0000000d;
