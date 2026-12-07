@@ -9,7 +9,12 @@ export default defineConfig(({ mode }) => ({
   build:
     mode === "library"
       ? {
-          lib: { entry: "src/index.ts", formats: ["es"], fileName: "index", cssFileName: "lyra" },
+          lib: {
+            entry: { index: "src/index.ts", styles: "src/styles/build.ts" },
+            formats: ["es"],
+            fileName: (_, name) => `${name}.js`,
+            cssFileName: "lyra",
+          },
           rollupOptions: {
             external: [/^react($|\/)/, /^react-dom($|\/)/, /^@ui-sdk\//],
             output: { banner: '"use client";' },

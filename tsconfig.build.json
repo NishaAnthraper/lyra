@@ -6,8 +6,8 @@
     "emitDeclarationOnly": true,
     "rootDir": "src",
     "outDir": "dist",
-    "types": []
+    "types": ["vite/client"]
   },
   "include": ["src"],
-  "exclude": ["src/**/*.figma.ts"]
+  "exclude": ["src/**/*.figma.ts", "src/styles/build.ts"]
 }
