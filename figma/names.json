@@ -146,5 +146,64 @@
         "With Error": "errorMessage"
       }
     }
+  },
+  "Badge": {
+    "nodeId": "620:965",
+    "Variant": {
+      "prop": "variant"
+    },
+    "Badge Text": {
+      "prop": "children"
+    },
+    "State": {
+      "values": {
+        "hover": "(not built, D-17)"
+      }
+    }
+  },
+  "Avatar": {
+    "nodeId": "625:2343",
+    "Type": {
+      "values": {
+        "image": "src"
+      }
+    },
+    "Avatar Text": {
+      "prop": "initials"
+    }
+  },
+  "Separator": {
+    "nodeId": "2727:1705",
+    "Orientation": {
+      "prop": "orientation"
+    }
+  },
+  "Alert": {
+    "nodeId": "628:2411",
+    "Variant": {
+      "prop": "variant"
+    },
+    "Title": {
+      "prop": "title"
+    },
+    "Description": {
+      "prop": "children"
+    },
+    "Icon": {
+      "prop": "icon"
+    }
+  },
+  "Card": {
+    "nodeId": "2779:1515"
+  },
+  "Progress": {
+    "nodeId": "2641:182",
+    "Progress": {
+      "prop": "value",
+      "values": {
+        "none": 0,
+        "full": 100
+      }
+    }
   }
 }
