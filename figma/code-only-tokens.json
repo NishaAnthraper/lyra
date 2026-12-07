@@ -1,0 +1,5 @@
+{
+  "comment": "Roles approved on 2026-12-07 that are not in Figma yet. Add them to the Theme collection, then delete this file's entries.",
+  "primary-hover": ["{color/blue/700}", "fade:primary:90"],
+  "destructive-hover": ["{color/red/700}", "fade:destructive:90"]
+}
