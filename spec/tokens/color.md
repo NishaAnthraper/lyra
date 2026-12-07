@@ -1,0 +1,48 @@
+# Color tokens
+
+Source of truth for names and values: the Lyra Figma file (`Primitives` and `Theme` collections). Names follow shadcn/ui so developers and AI tools already know them.
+
+## How names map
+| Where | Form | Example |
+|---|---|---|
+| Figma Theme variable | `muted-foreground` | one variable, Light and Dark modes |
+| CSS variable | `--muted-foreground` | set on `:root` (light) and `[data-theme="dark"]` |
+| Tailwind class | `text-muted-foreground` | via `@theme inline { --color-muted-foreground: var(--muted-foreground) }` |
+| Figma Primitive | `color/slate/950` | code: `--color-slate-950` (Tailwind's own scale) |
+
+## Roles (Theme collection)
+Each role points at a Primitive. Light / Dark:
+
+| Role | Light | Dark | Use |
+|---|---|---|---|
+| background | white | slate-950 | Page |
+| foreground | slate-950 | slate-50 | Main text |
+| card, popover | white | slate-950 | Raised surfaces |
+| card-foreground, popover-foreground | slate-950 | slate-50 | Text on them |
+| muted | slate-100 | slate-800 | Quiet fills |
+| muted-foreground | slate-500 | slate-400 | Secondary text |
+| border | slate-200 | slate-800 | Dividers, card edges |
+| input | slate-200 | slate-800 | Input borders (see open issue) |
+| primary | blue-600 | blue-400 | Main actions |
+| primary-foreground | slate-50 | slate-950 | Text on primary |
+| secondary, accent | slate-100 | slate-800 | Secondary fills, hover |
+| secondary-foreground, accent-foreground | slate-900 | slate-50 | Text on them |
+| destructive | red-600 | red-400 | Errors, delete |
+| destructive-foreground | slate-50 | slate-950 | Text on destructive |
+| ring | slate-950 | slate-300 | Keyboard focus |
+| chart-1 to chart-5 | fixed | fixed | Data colors |
+| sidebar-* (8 roles) | see Figma | see Figma | Sidebar surfaces |
+
+## Measured contrast
+Text pairs pass 4.5:1 in both themes (foreground 20.2 / 19.3, muted-foreground 4.76 / 7.66, primary-foreground 5.01 / 7.64, destructive-foreground 4.56 / 6.98).
+
+## Known gap (OI-01)
+`input` and `border` are about 1.2:1 (light) and 1.4:1 (dark) against background. WCAG 2.2 AA (1.4.11) asks 3:1 for the edge of a control, so inputs do not meet it.
+
+Decision (maintainer, 2026-12-07): keep the pale border for now. Documented as a known gap, not a pass. To fix later: point `input` at slate-500 in both themes (4.76:1 light, 4.24:1 dark). One change updates every control.
+
+## Rebranding
+Change the Primitive each role points at, or add a mode to Theme. Components do not change.
+
+## Test
+TOK-COLOR: the harness recomputes every pair above from the resolved values and fails the build below 4.5:1 (text) or 3:1 (control edges, focus ring).
