@@ -11,7 +11,7 @@ function text(layer: string) {
 
 export default {
   id: "popover",
-  imports: ['import { Button, Popover, PopoverContent, PopoverDescription, PopoverHeader, PopoverTitle, PopoverTrigger } from "lyra"'],
+  imports: ['import { Button, Popover, PopoverContent, PopoverDescription, PopoverHeader, PopoverTitle, PopoverTrigger } from "lyra-kit"'],
   example: figma.code`<Popover>\n  <PopoverTrigger render={<Button />}>Open</PopoverTrigger>\n  <PopoverContent>\n    <PopoverHeader>\n      <PopoverTitle>${text("Popover Title")}</PopoverTitle>\n      <PopoverDescription>${text("Popover Description")}</PopoverDescription>\n    </PopoverHeader>\n  </PopoverContent>\n</Popover>`,
   metadata: { nestable: true },
 }

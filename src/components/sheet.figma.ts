@@ -11,7 +11,7 @@ function text(layer: string) {
 
 export default {
   id: "sheet",
-  imports: ['import { Button, Sheet, SheetClose, SheetContent, SheetDescription, SheetFooter, SheetHeader, SheetTitle, SheetTrigger } from "lyra"'],
+  imports: ['import { Button, Sheet, SheetClose, SheetContent, SheetDescription, SheetFooter, SheetHeader, SheetTitle, SheetTrigger } from "lyra-kit"'],
   example: figma.code`<Sheet>\n  <SheetTrigger render={<Button />}>Open</SheetTrigger>\n  <SheetContent closeLabel="Close">\n    <SheetHeader>\n      <SheetTitle>${text("Sheet Title")}</SheetTitle>\n      <SheetDescription>${text("Sheet Description")}</SheetDescription>\n    </SheetHeader>\n    <SheetFooter>\n      <SheetClose render={<Button variant="outline" />}>Cancel</SheetClose>\n      <SheetClose render={<Button />}>Continue</SheetClose>\n    </SheetFooter>\n  </SheetContent>\n</Sheet>`,
   metadata: { nestable: true },
 }

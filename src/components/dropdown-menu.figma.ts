@@ -8,7 +8,7 @@ const instance = figma.selectedInstance
 
 export default {
   id: "dropdown-menu",
-  imports: ['import { Button, DropdownMenu, DropdownMenuTrigger, MenuContent, MenuItem } from "lyra"'],
+  imports: ['import { Button, DropdownMenu, DropdownMenuTrigger, MenuContent, MenuItem } from "lyra-kit"'],
   example: figma.code`<DropdownMenu>\n  <DropdownMenuTrigger render={<Button />}>Open</DropdownMenuTrigger>\n  <MenuContent>\n    <MenuItem>Label</MenuItem>\n  </MenuContent>\n</DropdownMenu>`,
   metadata: { nestable: true },
 }

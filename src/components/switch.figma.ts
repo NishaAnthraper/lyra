@@ -9,7 +9,7 @@ const disabled = instance.getEnum("Disabled", { false: false, true: true })
 
 export default {
   id: "switch",
-  imports: ['import { Switch } from "lyra"'],
+  imports: ['import { Switch } from "lyra-kit"'],
   example: figma.code`<Switch aria-label="Describe the setting"${checked ? " defaultChecked" : ""}${disabled ? " disabled" : ""} />`,
   metadata: { nestable: true },
 }

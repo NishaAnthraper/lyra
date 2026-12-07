@@ -8,7 +8,7 @@ const instance = figma.selectedInstance
 
 export default {
   id: "carousel",
-  imports: ['import { Carousel, CarouselItem } from "lyra"'],
+  imports: ['import { Carousel, CarouselItem } from "lyra-kit"'],
   example: figma.code`<Carousel aria-label="Slides" previousLabel="Previous slide" nextLabel="Next slide">\n  <CarouselItem>1</CarouselItem>\n  <CarouselItem>2</CarouselItem>\n</Carousel>`,
   metadata: { nestable: true },
 }

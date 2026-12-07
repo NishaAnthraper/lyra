@@ -12,7 +12,7 @@ const help = withHelp && helpLayer.type === "TEXT" ? ` helpText="${helpLayer.tex
 
 export default {
   id: "select-group",
-  imports: ['import { Select, SelectItem } from "lyra"'],
+  imports: ['import { Select, SelectItem } from "lyra-kit"'],
   example: figma.code`<Select label="${label}"${help}>\n  <SelectItem value="one">Option</SelectItem>\n</Select>`,
   metadata: { nestable: true },
 }

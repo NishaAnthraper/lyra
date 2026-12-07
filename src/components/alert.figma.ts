@@ -10,7 +10,7 @@ const description = instance.getString("Description")
 
 export default {
   id: "alert",
-  imports: ['import { Alert } from "lyra"'],
+  imports: ['import { Alert } from "lyra-kit"'],
   example: figma.code`<Alert${variant === "default" ? "" : ` variant="${variant}"`} title="${title}">\n  ${description}\n</Alert>`,
   metadata: { nestable: true },
 }

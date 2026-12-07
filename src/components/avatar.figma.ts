@@ -9,7 +9,7 @@ const initials = instance.getString("Avatar Text")
 
 export default {
   id: "avatar",
-  imports: ['import { Avatar } from "lyra"'],
+  imports: ['import { Avatar } from "lyra-kit"'],
   example: figma.code`<Avatar name="Person's name" initials="${initials}"${image ? ' src="photo.jpg"' : ""} />`,
   metadata: { nestable: true },
 }

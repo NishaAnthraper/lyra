@@ -11,7 +11,7 @@ function text(layer: string) {
 
 export default {
   id: "drawer",
-  imports: ['import { Button, Drawer, DrawerClose, DrawerContent, DrawerDescription, DrawerFooter, DrawerHeader, DrawerTitle, DrawerTrigger } from "lyra"'],
+  imports: ['import { Button, Drawer, DrawerClose, DrawerContent, DrawerDescription, DrawerFooter, DrawerHeader, DrawerTitle, DrawerTrigger } from "lyra-kit"'],
   example: figma.code`<Drawer>\n  <DrawerTrigger render={<Button />}>Open</DrawerTrigger>\n  <DrawerContent>\n    <DrawerHeader>\n      <DrawerTitle>${text("Title")}</DrawerTitle>\n      <DrawerDescription>${text("description")}</DrawerDescription>\n    </DrawerHeader>\n    <DrawerFooter>\n      <DrawerClose render={<Button />}>Action</DrawerClose>\n      <DrawerClose render={<Button variant="outline" />}>Cancel</DrawerClose>\n    </DrawerFooter>\n  </DrawerContent>\n</Drawer>`,
   metadata: { nestable: true },
 }

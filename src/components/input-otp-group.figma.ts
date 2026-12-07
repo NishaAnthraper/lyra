@@ -12,7 +12,7 @@ const help = withHelp && helpLayer.type === "TEXT" ? ` helpText="${helpLayer.tex
 
 export default {
   id: "input-otp-group",
-  imports: ['import { InputOTP } from "lyra"'],
+  imports: ['import { InputOTP } from "lyra-kit"'],
   example: figma.code`<InputOTP label="${label}"${help} />`,
   metadata: { nestable: true },
 }

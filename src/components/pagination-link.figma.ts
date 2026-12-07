@@ -8,7 +8,7 @@ const instance = figma.selectedInstance
 
 export default {
   id: "pagination-link",
-  imports: ['import { Pagination } from "lyra"'],
+  imports: ['import { Pagination } from "lyra-kit"'],
   example: figma.code`<Pagination aria-label="Pagination" previousLabel="Previous" nextLabel="Next" pageCount={10} />`,
   metadata: { nestable: true },
 }

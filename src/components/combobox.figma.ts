@@ -8,7 +8,7 @@ const text = "Choose"
 
 export default {
   id: "combobox",
-  imports: ['import { Combobox } from "lyra"'],
+  imports: ['import { Combobox } from "lyra-kit"'],
   example: figma.code`<Combobox\n  label="Label"\n  options={[{ value: "one", label: "Option" }]}\n  placeholder="${text}"\n  searchLabel="Search"\n  emptyMessage="Nothing found."\n/>`,
   metadata: { nestable: true },
 }

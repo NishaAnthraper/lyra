@@ -28,7 +28,7 @@ const rightIcon = !iconOnly && instance.getBoolean("Show Right Icon") ? icon("Ri
 
 export default {
   id: "button",
-  imports: ['import { Button } from "lyra"'],
+  imports: ['import { Button } from "lyra-kit"'],
   example: figma.code`<Button${variant === "default" ? "" : ` variant="${variant}"`}${size === "md" ? "" : ` size="${size}"`}${disabled ? " disabled" : ""}${iconOnly ? ' aria-label="Describe the action"' : ""}${leftIcon ? figma.code` leftIcon={${leftIcon}}` : ""}${rightIcon ? figma.code` rightIcon={${rightIcon}}` : ""}>${label ?? ""}</Button>`,
   metadata: { nestable: true },
 }

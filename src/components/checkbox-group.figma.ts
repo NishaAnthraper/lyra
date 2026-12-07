@@ -12,7 +12,7 @@ const checked = control.type === "INSTANCE" && control.getEnum("Checked", { fals
 
 export default {
   id: "checkbox-group",
-  imports: ['import { Checkbox } from "lyra"'],
+  imports: ['import { Checkbox } from "lyra-kit"'],
   example: figma.code`<Checkbox label="${label}"${checked ? " defaultChecked" : ""} />`,
   metadata: { nestable: true },
 }

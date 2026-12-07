@@ -11,7 +11,7 @@ function text(layer: string) {
 
 export default {
   id: "card",
-  imports: ['import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "lyra"'],
+  imports: ['import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "lyra-kit"'],
   example: figma.code`<Card>\n  <CardHeader>\n    <CardTitle>${text("Card Title")}</CardTitle>\n    <CardDescription>${text("Card Description")}</CardDescription>\n  </CardHeader>\n  <CardContent>${text("Main Content")}</CardContent>\n  <CardFooter>{/* Buttons */}</CardFooter>\n</Card>`,
   metadata: { nestable: true },
 }

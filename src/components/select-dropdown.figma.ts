@@ -8,7 +8,7 @@ const instance = figma.selectedInstance
 
 export default {
   id: "select-dropdown",
-  imports: ['import { SelectGroup, SelectItem, SelectLabel } from "lyra"'],
+  imports: ['import { SelectGroup, SelectItem, SelectLabel } from "lyra-kit"'],
   example: figma.code`<SelectGroup>\n  <SelectLabel>Group</SelectLabel>\n  <SelectItem value="one">Option</SelectItem>\n</SelectGroup>`,
   metadata: { nestable: true },
 }

@@ -8,7 +8,7 @@ const value = instance.getEnum("Progress", { none: 0, some: 27, full: 100 })
 
 export default {
   id: "progress",
-  imports: ['import { Progress } from "lyra"'],
+  imports: ['import { Progress } from "lyra-kit"'],
   example: figma.code`<Progress aria-label="Describe the task" value={${value}} />`,
   metadata: { nestable: true },
 }

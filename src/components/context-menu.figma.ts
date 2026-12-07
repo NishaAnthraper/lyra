@@ -8,7 +8,7 @@ const instance = figma.selectedInstance
 
 export default {
   id: "context-menu",
-  imports: ['import { ContextMenu, ContextMenuTrigger, MenuContent, MenuItem } from "lyra"'],
+  imports: ['import { ContextMenu, ContextMenuTrigger, MenuContent, MenuItem } from "lyra-kit"'],
   example: figma.code`<ContextMenu>\n  <ContextMenuTrigger tabIndex={0}>Right-click area</ContextMenuTrigger>\n  <MenuContent aria-label="Actions">\n    <MenuItem>Label</MenuItem>\n  </MenuContent>\n</ContextMenu>`,
   metadata: { nestable: true },
 }

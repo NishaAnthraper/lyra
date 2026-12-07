@@ -8,7 +8,7 @@ const instance = figma.selectedInstance
 
 export default {
   id: "calendar",
-  imports: ['import { Calendar } from "lyra"'],
+  imports: ['import { Calendar } from "lyra-kit"'],
   example: figma.code`<Calendar aria-label="Choose a date" />`,
   metadata: { nestable: true },
 }

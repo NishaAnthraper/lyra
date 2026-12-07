@@ -8,7 +8,7 @@ const groups = instance.getEnum("Variant", { Default: "", "No Dots": " groups={[
 
 export default {
   id: "input-otp-container",
-  imports: ['import { InputOTP } from "lyra"'],
+  imports: ['import { InputOTP } from "lyra-kit"'],
   example: figma.code`<InputOTP aria-label="Verification code"${groups} />`,
   metadata: { nestable: true },
 }
