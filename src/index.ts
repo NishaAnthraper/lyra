@@ -18,3 +18,8 @@ export { Drawer, DrawerClose, DrawerContent, DrawerDescription, DrawerFooter, Dr
 export { Popover, PopoverClose, PopoverContent, PopoverDescription, PopoverHeader, PopoverTitle, PopoverTrigger } from "./components/popover"
 export { HoverCard, HoverCardContent, HoverCardDescription, HoverCardHeader, HoverCardTitle, HoverCardTrigger } from "./components/hover-card"
 export { Tooltip, TooltipContent, TooltipTrigger } from "./components/tooltip"
+export { Accordion, AccordionItem, AccordionPanel, AccordionTrigger } from "./components/accordion"
+export { Breadcrumb, BreadcrumbEllipsis, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "./components/breadcrumb"
+export { ContextMenu, ContextMenuTrigger, DropdownMenu, DropdownMenuTrigger, Menubar, MenubarMenu, MenubarTrigger, MenuCheckboxItem, MenuContent, MenuGroup, MenuItem, MenuLabel, MenuRadioGroup, MenuRadioItem, MenuSeparator, MenuSub, MenuSubContent, MenuSubTrigger } from "./components/menu"
+export { Pagination, type PaginationProps } from "./components/pagination"
+export { Tabs, TabsList, TabsPanel, TabsTab } from "./components/tabs"

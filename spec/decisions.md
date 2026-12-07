@@ -24,3 +24,4 @@
 | D-20 | Pages behind overlays dim with `overlay`, black at 50% | Separates the window while the page stays recognizable. Added to Figma. |
 | D-21 | Sheet opens from any side, `end` by default | Follows reading direction. |
 | D-22 | Overlays fade over 200ms; Sheet and Drawer slide | Subtle, and off with reduced motion. |
+| D-23 | The current menu item is tinted `accent`, plus an inside `ring` outline for keyboard users | The tint alone is too faint to find your place. |

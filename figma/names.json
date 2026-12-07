@@ -229,5 +229,47 @@
     "Text": {
       "prop": "children"
     }
+  },
+  "Accordion": {
+    "nodeId": "2643:1487"
+  },
+  "Tabs": {
+    "nodeId": "2737:551"
+  },
+  "Tab Item": {
+    "nodeId": "2737:526"
+  },
+  "Breadcrumb Item": {
+    "nodeId": "2674:2237"
+  },
+  "Pagination Link": {
+    "nodeId": "2648:223"
+  },
+  "Pagination Item": {
+    "nodeId": "2648:238"
+  },
+  "Dropdown Menu": {
+    "nodeId": "2756:1962"
+  },
+  "Context Menu": {
+    "nodeId": "2759:2306"
+  },
+  "Menubar": {
+    "nodeId": "2760:2489"
+  },
+  "Menubar Trigger Item": {
+    "nodeId": "2760:2484"
+  },
+  "Menubar Dropdown": {
+    "nodeId": "2760:2658"
+  },
+  "Menu Item": {
+    "nodeId": "2740:597",
+    "Highlight": {
+      "values": {
+        "pointer": "(CSS highlight, no prop)",
+        "keyboard": "(CSS focus, no prop)"
+      }
+    }
   }
 }
