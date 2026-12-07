@@ -16,8 +16,8 @@ A name is required: `label`, `aria-label`, `aria-labelledby`, or an `id` that a 
 `checked` (Figma `Checked=on/off`), `defaultChecked`, `onCheckedChange`.
 
 ## Look
-Track spacing 11 by 6, knob spacing 5 in `background` with `shadow-lg`. Off `input`, on `primary`. Gap to label spacing 3. Mirrors in right-to-left. Disabled at 50% (not drawn in Figma).
-Keyboard focus: 2px `ring` outline with 2px gap (D-08). Not drawn in Figma. No motion.
+Track spacing 11 by 6, knob spacing 5 in `background` with `shadow-lg`. Off `input`, on `primary`. Gap to label spacing 3. Mirrors in right-to-left. Disabled at 50% (Figma `Disabled=true`).
+Keyboard focus: 2px `ring` outline with 2px gap (D-08), Figma `State=focus`. No motion.
 
 ## Known gap
 OI-01: the off track and its knob are below 3:1.

@@ -18,7 +18,9 @@ A name is required: `label`, `aria-label`, `aria-labelledby`, or an `id` that a 
 
 ## Look
 Height spacing 10, padding spacing 3 and 2, corner `radius-md`, fill `background`, edge `input`, text sm `foreground`, placeholder `muted-foreground`. Group gap spacing 1. Invalid edge `destructive`.
-Keyboard focus: 2px `ring` outline with 2px gap (D-08). Not drawn in Figma. No motion.
+Keyboard focus: 2px `ring` outline with 2px gap (D-08), Figma `State=focus`. No motion.
 
 ## Known gap
 OI-01: the edge is below 3:1.
+
+Error state: Figma `State=error`, a `destructive` edge.

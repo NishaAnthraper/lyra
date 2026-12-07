@@ -15,4 +15,4 @@
 | D-11 | The stylesheet has no global reset | Importing Lyra must not restyle the rest of someone's page. |
 | D-12 | Form fields take `label`, `helpText` and `errorMessage` props | One component covers Figma's bare and Group versions, and screen readers get the connections automatically. |
 | D-13 | Checkbox and Radio edges use `primary` | As drawn in Figma; visible, unlike the pale `input`. |
-| D-14 | Fields have an error state: `destructive` message and edge | Real forms need it. Not drawn in Figma yet. |
+| D-14 | Fields have an error state: `destructive` message and edge | Real forms need it. Added to Figma on 2026-12-07. |

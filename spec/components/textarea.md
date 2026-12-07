@@ -15,7 +15,9 @@ A name is required: `label`, `aria-label`, `aria-labelledby`, or an `id` that a 
 
 ## Look
 As Input, minimum height spacing 20, resizable downwards with the browser's own handle. `autoResize` from UI SDK grows it with the text.
-Keyboard focus: 2px `ring` outline with 2px gap (D-08). Not drawn in Figma. No motion.
+Keyboard focus: 2px `ring` outline with 2px gap (D-08), Figma `State=focus`. No motion.
 
 ## Known gap
 OI-01: the edge is below 3:1.
+
+Error state: Figma `State=error`, a `destructive` edge.

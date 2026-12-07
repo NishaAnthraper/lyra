@@ -17,4 +17,6 @@ A name is required: `label`, `aria-label`, `aria-labelledby`, or an `id` that a 
 
 ## Look
 spacing 4 square, corner `radius-sm`, edge `primary`, fill `background`; checked fill `primary` with a `primary-foreground` tick (spacing 3). Gap to label spacing 2. The press area is larger than the box, at least 24px (R-12).
-Keyboard focus: 2px `ring` outline with 2px gap (D-08). Not drawn in Figma. No motion.
+Keyboard focus: 2px `ring` outline with 2px gap (D-08), Figma `State=focus`. No motion.
+
+Error state: Figma `State=error`, a `destructive` edge.

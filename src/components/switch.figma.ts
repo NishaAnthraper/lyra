@@ -5,10 +5,11 @@ import figma from "figma"
 
 const instance = figma.selectedInstance
 const checked = instance.getEnum("Checked", { on: true, off: false })
+const disabled = instance.getEnum("Disabled", { false: false, true: true })
 
 export default {
   id: "switch",
   imports: ['import { Switch } from "lyra"'],
-  example: figma.code`<Switch aria-label="Describe the setting"${checked ? " defaultChecked" : ""} />`,
+  example: figma.code`<Switch aria-label="Describe the setting"${checked ? " defaultChecked" : ""}${disabled ? " disabled" : ""} />`,
   metadata: { nestable: true },
 }

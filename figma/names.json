@@ -51,6 +51,14 @@
     },
     "Help Text": {
       "prop": "helpText"
+    },
+    "State": {
+      "values": {
+        "default": "(empty)",
+        "filled": "(has a value)",
+        "focus": "(CSS focus, no prop)",
+        "error": "errorMessage"
+      }
     }
   },
   "Textarea": {
@@ -65,6 +73,14 @@
     },
     "Help Text": {
       "prop": "helpText"
+    },
+    "State": {
+      "values": {
+        "default": "(empty)",
+        "filled": "(has a value)",
+        "focus": "(CSS focus, no prop)",
+        "error": "errorMessage"
+      }
     }
   },
   "Checkbox": {
@@ -75,6 +91,12 @@
     },
     "Disabled": {
       "prop": "disabled"
+    },
+    "State": {
+      "values": {
+        "focus": "(CSS focus, no prop)",
+        "error": "errorMessage"
+      }
     }
   },
   "Radio": {
@@ -87,6 +109,12 @@
     },
     "Disabled": {
       "prop": "disabled"
+    },
+    "State": {
+      "values": {
+        "focus": "(CSS focus, no prop)",
+        "error": "errorMessage on RadioGroup"
+      }
     }
   },
   "Switch": {
@@ -97,6 +125,24 @@
       "values": {
         "on": true,
         "off": false
+      }
+    },
+    "Disabled": {
+      "prop": "disabled"
+    },
+    "State": {
+      "values": {
+        "focus": "(CSS focus, no prop)"
+      }
+    }
+  },
+  "RadioGroup": {
+    "figmaName": "Radio Group",
+    "nodeId": "6637:986",
+    "Variant": {
+      "values": {
+        "With Help Text": "helpText",
+        "With Error": "errorMessage"
       }
     }
   }
