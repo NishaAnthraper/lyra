@@ -51,3 +51,5 @@ Change the Primitive each role points at, or add a mode to Theme. Components do 
 
 ## Test
 TOK-COLOR: the harness recomputes every pair above from the resolved values and fails the build below 4.5:1 (text) or 3:1 (control edges, focus ring).
+
+OI-04 (known gap, kept on 2026-12-07): the selected tab and the current page number are marked by a box or edge at about 1.2:1, below 3:1. Screen readers are still told which is current.
