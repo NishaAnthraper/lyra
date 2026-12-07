@@ -478,6 +478,18 @@
   --primary-hover: var(--color-blue-700);
   --destructive-hover: var(--color-red-700);
   --overlay: #00000080;
+  --toast-success: var(--color-emerald-50);
+  --toast-success-border: var(--color-emerald-200);
+  --toast-success-foreground: var(--color-emerald-700);
+  --toast-info: var(--color-blue-50);
+  --toast-info-border: var(--color-blue-200);
+  --toast-info-foreground: var(--color-blue-700);
+  --toast-warning: var(--color-amber-50);
+  --toast-warning-border: var(--color-amber-200);
+  --toast-warning-foreground: var(--color-amber-700);
+  --toast-error: var(--color-red-50);
+  --toast-error-border: var(--color-red-200);
+  --toast-error-foreground: var(--color-red-700);
 }
 
 /* Theme: dark */
@@ -519,6 +531,18 @@
   --primary-hover: #51a2ffe5;
   --destructive-hover: #ff6467e5;
   --overlay: #00000080;
+  --toast-success: var(--color-emerald-950);
+  --toast-success-border: var(--color-emerald-800);
+  --toast-success-foreground: var(--color-emerald-300);
+  --toast-info: var(--color-blue-950);
+  --toast-info-border: var(--color-blue-800);
+  --toast-info-foreground: var(--color-blue-300);
+  --toast-warning: var(--color-amber-950);
+  --toast-warning-border: var(--color-amber-800);
+  --toast-warning-foreground: var(--color-amber-300);
+  --toast-error: var(--color-red-950);
+  --toast-error-border: var(--color-red-800);
+  --toast-error-foreground: var(--color-red-300);
 }
 
 /* Lets Tailwind classes such as bg-primary use the tokens above. */
@@ -558,6 +582,18 @@
   --color-primary-hover: var(--primary-hover);
   --color-destructive-hover: var(--destructive-hover);
   --color-overlay: var(--overlay);
+  --color-toast-success: var(--toast-success);
+  --color-toast-success-border: var(--toast-success-border);
+  --color-toast-success-foreground: var(--toast-success-foreground);
+  --color-toast-info: var(--toast-info);
+  --color-toast-info-border: var(--toast-info-border);
+  --color-toast-info-foreground: var(--toast-info-foreground);
+  --color-toast-warning: var(--toast-warning);
+  --color-toast-warning-border: var(--toast-warning-border);
+  --color-toast-warning-foreground: var(--toast-warning-foreground);
+  --color-toast-error: var(--toast-error);
+  --color-toast-error-border: var(--toast-error-border);
+  --color-toast-error-foreground: var(--toast-error-foreground);
   --radius-lg: var(--radius);
   --radius-md: calc(var(--radius) - (var(--radius-lg) - var(--radius-md)));
   --radius-sm: calc(var(--radius) - (var(--radius-lg) - var(--radius-sm)));

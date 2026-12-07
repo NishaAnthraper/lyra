@@ -65,6 +65,10 @@ const pairs = [
   ["background", "primary", 3], // switch knob, on
   ["background", "input", 3], // switch knob, off
   ["primary", "secondary", 3], // progress fill against its track
+  ...["success", "info", "warning", "error"].flatMap((type) => [
+    [`toast-${type}-foreground`, `toast-${type}`, 4.5],
+    ["primary-foreground", `toast-${type}-foreground`, 4.5], // the toast's action button
+  ]),
   ["ring", "background", 3],
   ["input", "background", 3],
   ["border", "background", 3],
