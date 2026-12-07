@@ -30,6 +30,8 @@ Each role points at a Primitive. Light / Dark:
 | destructive | red-600 | red-400 | Errors, delete |
 | destructive-foreground | slate-50 | slate-950 | Text on destructive |
 | ring | slate-950 | slate-300 | Keyboard focus |
+| primary-hover | blue-700 | primary at 90% | Hover on primary (code only, D-07) |
+| destructive-hover | red-700 | destructive at 90% | Hover on destructive (code only, D-07) |
 | chart-1 to chart-5 | fixed | fixed | Data colors |
 | sidebar-* (8 roles) | see Figma | see Figma | Sidebar surfaces |
 
@@ -40,6 +42,9 @@ Text pairs pass 4.5:1 in both themes (foreground 20.2 / 19.3, muted-foreground 4
 `input` and `border` are about 1.2:1 (light) and 1.4:1 (dark) against background. WCAG 2.2 AA (1.4.11) asks 3:1 for the edge of a control, so inputs do not meet it.
 
 Decision (maintainer, 2026-12-07): keep the pale border for now. Documented as a known gap, not a pass. To fix later: point `input` at slate-500 in both themes (4.76:1 light, 4.24:1 dark). One change updates every control.
+
+## Open (OI-03)
+`muted-foreground` on `muted` is 4.35:1 in light, below 4.5:1. Passes on `background` (4.76). Not used by Button. Needs a decision before any component puts secondary text on a muted fill.
 
 ## Rebranding
 Change the Primitive each role points at, or add a mode to Theme. Components do not change.

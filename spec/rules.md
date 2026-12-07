@@ -7,7 +7,7 @@
 
 ## Component API
 - R-04 Common props: `variant`, `size`, `disabled`, `className`. Same name means same meaning everywhere.
-- R-05 Sizes are `sm`, `md`, `lg`. Default `md`.
+- R-05 Sizes are `sm`, `md`, `lg`. Default `md` (Figma `Size=default`). Button also has `icon`, a square size for icon-only actions.
 - R-06 Every component forwards `ref` and passes extra props to its root.
 
 ## Styling

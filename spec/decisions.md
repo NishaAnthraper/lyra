@@ -8,3 +8,8 @@
 | D-04 | React 19 or newer | UI SDK requires it. |
 | D-05 | Behaviors from UI SDK, visuals from Lyra | No duplicated accessibility logic. |
 | D-06 | UI SDK is a beta; pin its version | Avoid surprise breaking changes. |
+| D-07 | Light-mode hover on primary and destructive darkens one shade instead of fading | Figma's 90% fade drops label text to 4.28:1 and 4.34:1, below WCAG AA. |
+| D-08 | Keyboard focus is a 2px `ring` outline with a 2px gap | Visible on every variant, including primary. |
+| D-09 | The outline Button edge uses `input`, though Figma shows `border` | R-08: fixing OI-01 later will then reach it. |
+| D-10 | Figma links to code with Code Connect | Developers see real Lyra code in Dev Mode. |
+| D-11 | The stylesheet has no global reset | Importing Lyra must not restyle the rest of someone's page. |
