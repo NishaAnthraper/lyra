@@ -18,3 +18,6 @@
 | D-14 | Fields have an error state: `destructive` message and edge | Real forms need it. Added to Figma on 2026-12-07. |
 | D-15 | Light `muted-foreground` moved from slate-500 to slate-600 | slate-500 on `muted` was 4.35:1, below WCAG AA. Closes OI-03. |
 | D-16 | MIT license | Anyone may use and adapt Lyra, keeping the notice. |
+| D-17 | Badge has no hover | It is a label; Figma's 80% fade also fails contrast. |
+| D-18 | Card is built from parts | Flexible, and familiar from shadcn. |
+| D-19 | Alerts are silent unless `announce` is set | Interrupting for text already on the page is disruptive. |

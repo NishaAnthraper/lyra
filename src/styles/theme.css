@@ -559,8 +559,14 @@
   --radius-md: calc(var(--radius) - (var(--radius-lg) - var(--radius-md)));
   --radius-sm: calc(var(--radius) - (var(--radius-lg) - var(--radius-sm)));
   --font-sans: var(--font-family-sans), ui-sans-serif, system-ui, sans-serif;
+  --text-xs: var(--font-size-xs);
+  --text-xs--line-height: var(--font-leading-4);
   --text-sm: var(--font-size-sm);
   --text-sm--line-height: var(--font-leading-5);
+  --text-base: var(--font-size-base);
+  --text-base--line-height: var(--font-leading-6);
+  --text-xl: var(--font-size-xl);
+  --text-xl--line-height: var(--font-leading-7);
   --shadow-2xs: 0px 1px 0px 0px #0000000d;
   --shadow-xs: 0px 1px 2px 0px #0000000d;
   --shadow-sm: 0px 1px 2px 0px #0000000f, 0px 1px 3px 0px #0000001a;
