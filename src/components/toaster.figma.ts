@@ -21,7 +21,7 @@ const described = instance.getEnum("Type", {
   Success: false,
 })
 const rich = instance.getEnum("Rich Colors", { on: " richColors", off: "" })
-const title = instance.getString("Title")
+const title = instance.getString("Toast Title")
 const options = [
   described ? `description: "${instance.getString("Toast Description")}"` : "",
   instance.getBoolean("Show Action") ? 'action: { label: "Undo", onAction: undo }' : "",
