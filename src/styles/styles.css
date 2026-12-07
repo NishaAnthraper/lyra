@@ -1,0 +1,7 @@
+/* The stylesheet users import. It is compiled at build time, so they do not need Tailwind.
+   It has no global reset, so it never restyles the rest of their page. */
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "./theme.css";
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "../components/*.tsx";

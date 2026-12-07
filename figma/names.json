@@ -1,0 +1,11 @@
+{
+  "Button": {
+    "nodeId": "612:5294",
+    "Variant": { "prop": "variant" },
+    "Size": { "prop": "size", "values": { "default": "md" } },
+    "State": { "values": { "disabled": "disabled", "hover": "(CSS hover, no prop)" } },
+    "Label": { "prop": "children" },
+    "Left Icon": { "prop": "leftIcon", "shownBy": "Show Left Icon", "whenSizeIsIcon": "children" },
+    "Right Icon": { "prop": "rightIcon", "shownBy": "Show Right Icon" }
+  }
+}
