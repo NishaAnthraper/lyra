@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client"
 import { Button, type ButtonProps } from "../src/components/button"
 import { Display } from "./display"
 import { Forms } from "./forms"
+import { Overlays } from "./overlays"
 import "./preview.css"
 
 const variants = ["default", "secondary", "destructive", "outline", "ghost", "link"] as const
@@ -46,6 +47,7 @@ function Preview() {
       {variants.map((variant) => <Row key={variant} variant={variant} />)}
       <Forms />
       <Display />
+      <Overlays />
     </main>
   )
 }
