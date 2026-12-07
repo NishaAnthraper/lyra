@@ -8,11 +8,11 @@
 ## Component API
 - R-04 Common props: `variant`, `size`, `disabled`, `className`. Same name means same meaning everywhere.
 - R-05 Sizes are `sm`, `md`, `lg`. Default `md` (Figma `Size=default`). Button also has `icon`, a square size for icon-only actions.
-- R-06 Every component forwards `ref` and passes extra props to its root.
+- R-06 Every component forwards `ref` and passes extra props to its root. On form fields these go to the control itself, not the wrapper around its label.
 
 ## Styling
 - R-07 Only token-backed classes. No raw colors, no `dark:`.
-- R-08 Control borders use `border-input`. It must reach 3:1 against the background (open issue OI-01 in `spec/tokens/color.md`). `border` is decorative only.
+- R-08 Control borders use `border-input`. It must reach 3:1 against the background (open issue OI-01 in `spec/tokens/color.md`). `border` is decorative only. Checkbox and Radio use `border-primary`, as drawn in Figma (D-13).
 - R-09 Motion respects `prefers-reduced-motion`.
 
 ## Accessibility

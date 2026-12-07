@@ -1,11 +1,149 @@
 {
   "Button": {
     "nodeId": "612:5294",
-    "Variant": { "prop": "variant" },
-    "Size": { "prop": "size", "values": { "default": "md" } },
-    "State": { "values": { "disabled": "disabled", "hover": "(CSS hover, no prop)" } },
-    "Label": { "prop": "children" },
-    "Left Icon": { "prop": "leftIcon", "shownBy": "Show Left Icon", "whenSizeIsIcon": "children" },
-    "Right Icon": { "prop": "rightIcon", "shownBy": "Show Right Icon" }
+    "Variant": {
+      "prop": "variant"
+    },
+    "Size": {
+      "prop": "size",
+      "values": {
+        "default": "md"
+      }
+    },
+    "State": {
+      "values": {
+        "disabled": "disabled",
+        "hover": "(CSS hover, no prop)"
+      }
+    },
+    "Label": {
+      "prop": "children"
+    },
+    "Left Icon": {
+      "prop": "leftIcon",
+      "shownBy": "Show Left Icon",
+      "whenSizeIsIcon": "children"
+    },
+    "Right Icon": {
+      "prop": "rightIcon",
+      "shownBy": "Show Right Icon"
+    }
+  },
+  "Label": {
+    "figmaName": "Label Text",
+    "nodeId": "2604:4202",
+    "Label Text": {
+      "prop": "children"
+    },
+    "Disabled": {
+      "prop": "disabled"
+    }
+  },
+  "Input": {
+    "nodeId": "2630:194",
+    "group": "2820:1838",
+    "Input Text": {
+      "prop": "defaultValue",
+      "whenStateIsDefault": "placeholder"
+    },
+    "Disabled": {
+      "prop": "disabled"
+    },
+    "Help Text": {
+      "prop": "helpText"
+    },
+    "State": {
+      "values": {
+        "default": "(empty)",
+        "filled": "(has a value)",
+        "focus": "(CSS focus, no prop)",
+        "error": "errorMessage"
+      }
+    }
+  },
+  "Textarea": {
+    "nodeId": "2630:218",
+    "group": "2820:1868",
+    "Input Text": {
+      "prop": "defaultValue",
+      "whenStateIsDefault": "placeholder"
+    },
+    "Disabled": {
+      "prop": "disabled"
+    },
+    "Help Text": {
+      "prop": "helpText"
+    },
+    "State": {
+      "values": {
+        "default": "(empty)",
+        "filled": "(has a value)",
+        "focus": "(CSS focus, no prop)",
+        "error": "errorMessage"
+      }
+    }
+  },
+  "Checkbox": {
+    "nodeId": "2629:162",
+    "group": "2820:1848",
+    "Checked": {
+      "prop": "checked"
+    },
+    "Disabled": {
+      "prop": "disabled"
+    },
+    "State": {
+      "values": {
+        "focus": "(CSS focus, no prop)",
+        "error": "errorMessage"
+      }
+    }
+  },
+  "Radio": {
+    "nodeId": "2630:324",
+    "Label Text": {
+      "prop": "label"
+    },
+    "Checked": {
+      "prop": "RadioGroup value"
+    },
+    "Disabled": {
+      "prop": "disabled"
+    },
+    "State": {
+      "values": {
+        "focus": "(CSS focus, no prop)",
+        "error": "errorMessage on RadioGroup"
+      }
+    }
+  },
+  "Switch": {
+    "nodeId": "2657:235",
+    "group": "2820:1867",
+    "Checked": {
+      "prop": "checked",
+      "values": {
+        "on": true,
+        "off": false
+      }
+    },
+    "Disabled": {
+      "prop": "disabled"
+    },
+    "State": {
+      "values": {
+        "focus": "(CSS focus, no prop)"
+      }
+    }
+  },
+  "RadioGroup": {
+    "figmaName": "Radio Group",
+    "nodeId": "6637:986",
+    "Variant": {
+      "values": {
+        "With Help Text": "helpText",
+        "With Error": "errorMessage"
+      }
+    }
   }
 }

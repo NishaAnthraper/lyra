@@ -1,6 +1,7 @@
 import { useState } from "react"
 import { createRoot } from "react-dom/client"
 import { Button, type ButtonProps } from "../src/components/button"
+import { Forms } from "./forms"
 import "./preview.css"
 
 const variants = ["default", "secondary", "destructive", "outline", "ghost", "link"] as const
@@ -42,6 +43,7 @@ function Preview() {
         </Button>
       </div>
       {variants.map((variant) => <Row key={variant} variant={variant} />)}
+      <Forms />
     </main>
   )
 }

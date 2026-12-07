@@ -43,6 +43,8 @@ Text pairs pass 4.5:1 in both themes (foreground 20.2 / 19.3, muted-foreground 4
 
 Decision (maintainer, 2026-12-07): keep the pale border for now. Documented as a known gap, not a pass. To fix later: point `input` at slate-500 in both themes (4.76:1 light, 4.24:1 dark). One change updates every control.
 
+OI-01 also covers the Switch (decided 2026-12-07): the off track (`input` on `background`) and the knob against it (`background` on `input`) are below 3:1 in both themes.
+
 ## Open (OI-03)
 `muted-foreground` on `muted` is 4.35:1 in light, below 4.5:1. Passes on `background` (4.76). Not used by Button. Needs a decision before any component puts secondary text on a muted fill.
 
