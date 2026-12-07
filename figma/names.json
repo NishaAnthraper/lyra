@@ -264,6 +264,12 @@
     "nodeId": "2760:2658"
   },
   "Menu Item": {
-    "nodeId": "2740:597"
+    "nodeId": "2740:597",
+    "Highlight": {
+      "values": {
+        "pointer": "(CSS highlight, no prop)",
+        "keyboard": "(CSS focus, no prop)"
+      }
+    }
   }
 }
