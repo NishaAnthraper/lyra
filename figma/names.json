@@ -271,5 +271,59 @@
         "keyboard": "(CSS focus, no prop)"
       }
     }
+  },
+  "Select Trigger": {
+    "nodeId": "2695:453"
+  },
+  "Select Dropdown": {
+    "nodeId": "2704:1730"
+  },
+  "Select Group": {
+    "nodeId": "2820:1849"
+  },
+  "Combobox Trigger": {
+    "nodeId": "2765:3236"
+  },
+  "Combobox": {
+    "nodeId": "2764:3195"
+  },
+  "Command": {
+    "nodeId": "2763:2965"
+  },
+  "Calendar": {
+    "nodeId": "2680:343"
+  },
+  "Days": {
+    "nodeId": "2681:469"
+  },
+  "Date Picker": {
+    "nodeId": "2819:1826"
+  },
+  "Table": {
+    "nodeId": "2814:1275"
+  },
+  "Carousel": {
+    "nodeId": "2813:1240"
+  },
+  "Slider": {
+    "nodeId": "2666:1561"
+  },
+  "Toggle": {
+    "nodeId": "2776:902"
+  },
+  "Input OTP": {
+    "nodeId": "2823:2034"
+  },
+  "Input OTP Container": {
+    "nodeId": "2823:2069"
+  },
+  "Input OTP Group": {
+    "nodeId": "2823:2108"
+  },
+  "Sonner": {
+    "nodeId": "2807:892"
+  },
+  "Scrollbar": {
+    "nodeId": "2823:2172"
   }
 }
