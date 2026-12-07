@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client"
 import { Button, type ButtonProps } from "../src/components/button"
 import { Display } from "./display"
 import { Forms } from "./forms"
+import { Menus } from "./menus"
 import { Overlays } from "./overlays"
 import "./preview.css"
 
@@ -48,6 +49,7 @@ function Preview() {
       <Forms />
       <Display />
       <Overlays />
+      <Menus />
     </main>
   )
 }
