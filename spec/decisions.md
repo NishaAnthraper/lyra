@@ -13,3 +13,6 @@
 | D-09 | The outline Button edge uses `input`, though Figma shows `border` | R-08: fixing OI-01 later will then reach it. |
 | D-10 | Figma links to code with Code Connect | Developers see real Lyra code in Dev Mode. |
 | D-11 | The stylesheet has no global reset | Importing Lyra must not restyle the rest of someone's page. |
+| D-12 | Form fields take `label`, `helpText` and `errorMessage` props | One component covers Figma's bare and Group versions, and screen readers get the connections automatically. |
+| D-13 | Checkbox and Radio edges use `primary` | As drawn in Figma; visible, unlike the pale `input`. |
+| D-14 | Fields have an error state: `destructive` message and edge | Real forms need it. Not drawn in Figma yet. |
