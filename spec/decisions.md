@@ -21,3 +21,6 @@
 | D-17 | Badge has no hover | It is a label; Figma's 80% fade also fails contrast. |
 | D-18 | Card is built from parts | Flexible, and familiar from shadcn. |
 | D-19 | Alerts are silent unless `announce` is set | Interrupting for text already on the page is disruptive. |
+| D-20 | Pages behind overlays dim with `overlay`, black at 50% | Separates the window while the page stays recognizable. Added to Figma. |
+| D-21 | Sheet opens from any side, `end` by default | Follows reading direction. |
+| D-22 | Overlays fade over 200ms; Sheet and Drawer slide | Subtle, and off with reduced motion. |
