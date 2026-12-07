@@ -1,6 +1,7 @@
 import { useState } from "react"
 import { createRoot } from "react-dom/client"
 import { Button, type ButtonProps } from "../src/components/button"
+import { Complex } from "./complex"
 import { Display } from "./display"
 import { Forms } from "./forms"
 import { Menus } from "./menus"
@@ -50,6 +51,7 @@ function Preview() {
       <Display />
       <Overlays />
       <Menus />
+      <Complex />
     </main>
   )
 }
