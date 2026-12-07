@@ -579,6 +579,54 @@
     "overlay": [
       "#00000080",
       "#00000080"
+    ],
+    "toast-success": [
+      "{color/emerald/50}",
+      "{color/emerald/950}"
+    ],
+    "toast-success-border": [
+      "{color/emerald/200}",
+      "{color/emerald/800}"
+    ],
+    "toast-success-foreground": [
+      "{color/emerald/700}",
+      "{color/emerald/300}"
+    ],
+    "toast-info": [
+      "{color/blue/50}",
+      "{color/blue/950}"
+    ],
+    "toast-info-border": [
+      "{color/blue/200}",
+      "{color/blue/800}"
+    ],
+    "toast-info-foreground": [
+      "{color/blue/700}",
+      "{color/blue/300}"
+    ],
+    "toast-warning": [
+      "{color/amber/50}",
+      "{color/amber/950}"
+    ],
+    "toast-warning-border": [
+      "{color/amber/200}",
+      "{color/amber/800}"
+    ],
+    "toast-warning-foreground": [
+      "{color/amber/700}",
+      "{color/amber/300}"
+    ],
+    "toast-error": [
+      "{color/red/50}",
+      "{color/red/950}"
+    ],
+    "toast-error-border": [
+      "{color/red/200}",
+      "{color/red/800}"
+    ],
+    "toast-error-foreground": [
+      "{color/red/700}",
+      "{color/red/300}"
     ]
   },
   "Effects": {

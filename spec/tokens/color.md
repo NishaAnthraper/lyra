@@ -32,6 +32,10 @@ Each role points at a Primitive. Light / Dark:
 | ring | slate-950 | slate-300 | Keyboard focus |
 | primary-hover | blue-700 | blue-400 at 90% | Hover on primary (D-07) |
 | overlay | black at 50% | black at 50% | Page behind Dialog, Alert Dialog, Sheet, Drawer (D-20) |
+| toast-success (+ border, foreground) | emerald-50, 200, 700 | emerald-950, 800, 300 | Colored toasts (D-24) |
+| toast-info (+ border, foreground) | blue-50, 200, 700 | blue-950, 800, 300 | Colored toasts (D-24) |
+| toast-warning (+ border, foreground) | amber-50, 200, 700 | amber-950, 800, 300 | Colored toasts (D-24) |
+| toast-error (+ border, foreground) | red-50, 200, 700 | red-950, 800, 300 | Colored toasts (D-24) |
 | destructive-hover | red-700 | red-400 at 90% | Hover on destructive (D-07) |
 | chart-1 to chart-5 | fixed | fixed | Data colors |
 | sidebar-* (8 roles) | see Figma | see Figma | Sidebar surfaces |
@@ -52,4 +56,6 @@ Change the Primitive each role points at, or add a mode to Theme. Components do 
 ## Test
 TOK-COLOR: the harness recomputes every pair above from the resolved values and fails the build below 4.5:1 (text) or 3:1 (control edges, focus ring).
 
-OI-04 (known gap, kept on 2026-12-07): the selected tab and the current page number are marked by a box or edge at about 1.2:1, below 3:1. Screen readers are still told which is current.
+OI-04 (known gap, kept on 2026-12-07): the selected tab, the current page number and a pressed Toggle are marked by a box or edge at about 1.2:1, below 3:1. Screen readers are still told which is current.
+
+OI-05 (known gap, as drawn): the scrollbar thumb is about 1.2:1, and Calendar days from the next or previous month are at 30%, though they can be picked.

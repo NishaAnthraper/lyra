@@ -25,3 +25,6 @@
 | D-21 | Sheet opens from any side, `end` by default | Follows reading direction. |
 | D-22 | Overlays fade over 200ms; Sheet and Drawer slide | Subtle, and off with reduced motion. |
 | D-23 | The current menu item is tinted `accent`, plus an inside `ring` outline for keyboard users | The tint alone is too faint to find your place. |
+| D-24 | Colored toasts use 700 text on 50 (Light) and 300 on 950 (Dark), as `toast-*` roles | The drawn 600 shades failed contrast and had no Dark version. Added to Figma. |
+| D-25 | Calendar underlines today | A quiet cue that does not look like a selection. |
+| D-26 | Date Picker is a button that opens a Calendar | Matches Figma; UI SDK's own date picker is a typed field. |
