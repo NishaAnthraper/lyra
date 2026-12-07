@@ -205,5 +205,29 @@
         "full": 100
       }
     }
+  },
+  "Dialog": {
+    "nodeId": "2733:1762"
+  },
+  "Alert Dialog": {
+    "nodeId": "2672:1526"
+  },
+  "Sheet": {
+    "nodeId": "2774:777"
+  },
+  "Drawer": {
+    "nodeId": "2786:1030"
+  },
+  "Popover": {
+    "nodeId": "2782:1741"
+  },
+  "Hover Card": {
+    "nodeId": "2785:828"
+  },
+  "Tooltip": {
+    "nodeId": "2688:451",
+    "Text": {
+      "prop": "children"
+    }
   }
 }
