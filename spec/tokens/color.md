@@ -20,7 +20,7 @@ Each role points at a Primitive. Light / Dark:
 | card, popover | white | slate-950 | Raised surfaces |
 | card-foreground, popover-foreground | slate-950 | slate-50 | Text on them |
 | muted | slate-100 | slate-800 | Quiet fills |
-| muted-foreground | slate-500 | slate-400 | Secondary text |
+| muted-foreground | slate-600 | slate-400 | Secondary text |
 | border | slate-200 | slate-800 | Dividers, card edges |
 | input | slate-200 | slate-800 | Input borders (see open issue) |
 | primary | blue-600 | blue-400 | Main actions |
@@ -36,7 +36,7 @@ Each role points at a Primitive. Light / Dark:
 | sidebar-* (8 roles) | see Figma | see Figma | Sidebar surfaces |
 
 ## Measured contrast
-Text pairs pass 4.5:1 in both themes (foreground 20.2 / 19.3, muted-foreground 4.76 / 7.66, primary-foreground 5.01 / 7.64, destructive-foreground 4.56 / 6.98).
+Text pairs pass 4.5:1 in both themes (foreground 20.2 / 19.3, muted-foreground 7.58 / 7.66, primary-foreground 5.01 / 7.64, destructive-foreground 4.56 / 6.98).
 
 ## Known gap (OI-01)
 `input` and `border` are about 1.2:1 (light) and 1.4:1 (dark) against background. WCAG 2.2 AA (1.4.11) asks 3:1 for the edge of a control, so inputs do not meet it.
@@ -44,9 +44,6 @@ Text pairs pass 4.5:1 in both themes (foreground 20.2 / 19.3, muted-foreground 4
 Decision (maintainer, 2026-12-07): keep the pale border for now. Documented as a known gap, not a pass. To fix later: point `input` at slate-500 in both themes (4.76:1 light, 4.24:1 dark). One change updates every control.
 
 OI-01 also covers the Switch (decided 2026-12-07): the off track (`input` on `background`) and the knob against it (`background` on `input`) are below 3:1 in both themes.
-
-## Open (OI-03)
-`muted-foreground` on `muted` is 4.35:1 in light, below 4.5:1. Passes on `background` (4.76). Not used by Button. Needs a decision before any component puts secondary text on a muted fill.
 
 ## Rebranding
 Change the Primitive each role points at, or add a mode to Theme. Components do not change.

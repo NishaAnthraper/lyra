@@ -453,7 +453,7 @@
       "{color/slate/800}"
     ],
     "muted-foreground": [
-      "{color/slate/500}",
+      "{color/slate/600}",
       "{color/slate/400}"
     ],
     "card": [

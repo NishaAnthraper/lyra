@@ -76,7 +76,6 @@ const known = {
   "input on background": "OI-01",
   "border on background": "OI-01",
   "background on input": "OI-01",
-  "light: muted-foreground on muted": "OI-03",
 }
 
 for (const [mode, theme] of Object.entries(themes)) {
