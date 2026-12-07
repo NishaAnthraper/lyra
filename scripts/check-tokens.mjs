@@ -29,8 +29,6 @@ for (const name of Object.keys(figma.Theme)) {
 function color(value, theme) {
   const alias = value.match(/^var\((--[\w-]+)\)$/)
   if (alias) return color(theme[alias[1]] ?? primitives[alias[1]], theme)
-  const fade = value.match(/^color-mix\(in srgb, var\((--[\w-]+)\) (\d+)%, transparent\)$/)
-  if (fade) return [...color(theme[fade[1]], theme).slice(0, 3), fade[2] / 100]
   const [r, g, b, a = 255] = value.slice(1).match(/../g).map((h) => parseInt(h, 16))
   return [r, g, b, a / 255]
 }

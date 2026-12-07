@@ -4,7 +4,6 @@ import { readFileSync, writeFileSync } from "node:fs"
 
 const read = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"))
 const figma = read("../figma/variables.json")
-const { comment, ...codeOnly } = read("../figma/code-only-tokens.json")
 
 export const cssName = (name) => "--" + name.replaceAll("/", "-")
 
@@ -22,15 +21,8 @@ function primitive(name, value) {
   return rem(+value.toFixed(2))
 }
 
-// "{color/white}" points at another token; "fade:primary:90" is that role at 90% strength.
-function role(value) {
-  if (value.startsWith("{")) return `var(${cssName(value.slice(1, -1))})`
-  if (value.startsWith("fade:")) {
-    const [, name, percent] = value.split(":")
-    return `color-mix(in srgb, var(--${name}) ${percent}%, transparent)`
-  }
-  return value
-}
+// "{color/white}" points at another token; anything else is a color value.
+const role = (value) => (value.startsWith("{") ? `var(${cssName(value.slice(1, -1))})` : value)
 
 const shadow = (layers) =>
   layers
@@ -38,7 +30,7 @@ const shadow = (layers) =>
     .join(", ")
 
 export function themeCss() {
-  const roles = { ...figma.Theme, ...codeOnly }
+  const roles = figma.Theme
   const colorRoles = Object.keys(roles).filter((name) => name !== "radius")
   const lines = (list) => list.map(([name, value]) => `  ${name}: ${value};`).join("\n")
   const mode = (index) => lines(Object.entries(roles).map(([name, values]) => [cssName(name), role(values[index])]))
