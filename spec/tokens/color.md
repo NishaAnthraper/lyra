@@ -30,8 +30,8 @@ Each role points at a Primitive. Light / Dark:
 | destructive | red-600 | red-400 | Errors, delete |
 | destructive-foreground | slate-50 | slate-950 | Text on destructive |
 | ring | slate-950 | slate-300 | Keyboard focus |
-| primary-hover | blue-700 | primary at 90% | Hover on primary (code only, D-07) |
-| destructive-hover | red-700 | destructive at 90% | Hover on destructive (code only, D-07) |
+| primary-hover | blue-700 | blue-400 at 90% | Hover on primary (D-07) |
+| destructive-hover | red-700 | red-400 at 90% | Hover on destructive (D-07) |
 | chart-1 to chart-5 | fixed | fixed | Data colors |
 | sidebar-* (8 roles) | see Figma | see Figma | Sidebar surfaces |
 

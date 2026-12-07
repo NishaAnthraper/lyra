@@ -567,6 +567,14 @@
     "sidebar-ring": [
       "{primary}",
       "{primary}"
+    ],
+    "primary-hover": [
+      "{color/blue/700}",
+      "#51a2ffe5"
+    ],
+    "destructive-hover": [
+      "{color/red/700}",
+      "#ff6467e5"
     ]
   },
   "Effects": {

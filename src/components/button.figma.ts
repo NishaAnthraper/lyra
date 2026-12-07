@@ -14,7 +14,7 @@ const variant = instance.getEnum("Variant", {
   link: "link",
 })
 const size = instance.getEnum("Size", { default: "md", sm: "sm", lg: "lg", icon: "icon" })
-const disabled = instance.getEnum("State", { default: false, hover: false, disabled: true })
+const disabled = instance.getEnum("State", { default: false, hover: false, focus: false, disabled: true })
 
 function icon(name: string) {
   const swapped = instance.getInstanceSwap(name)

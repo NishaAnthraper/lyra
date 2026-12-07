@@ -26,7 +26,7 @@ In right-to-left languages the row mirrors, so `leftIcon` sits at the start of t
 | Hover, `secondary` | whole button at 80% |
 | Hover, `outline` and `ghost` | `accent` fill, `accent-foreground` text |
 | Hover, `link` | no change (as in Figma) |
-| Keyboard focus | 2px `ring` outline, 2px gap (D-08; not drawn in Figma) |
+| Keyboard focus | 2px `ring` outline, 2px gap (D-08), Figma `State=focus` |
 | Disabled | 50%, no hover, not focusable |
 | Pending | wait cursor, stays focusable, ignores presses |
 
@@ -59,5 +59,4 @@ All sizes: gap spacing 1.5, corner `radius`, text sm (14) medium with leading 5,
 
 ## Known gaps and open questions
 - **OI-01** (known gap, not a pass): the `outline` edge uses `input`, about 1.2:1 light and 1.4:1 dark, below 3:1.
-- Figma draws no keyboard focus state, and still shows the 90% hover fade. Update Figma to match D-07 and D-08.
 - Figma's hidden icon layers are mostly 24px while every visible icon is 20px. Code uses 20.

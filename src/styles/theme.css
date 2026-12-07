@@ -515,8 +515,8 @@
   --sidebar-accent-foreground: var(--color-slate-50);
   --sidebar-border: var(--border);
   --sidebar-ring: var(--primary);
-  --primary-hover: color-mix(in srgb, var(--primary) 90%, transparent);
-  --destructive-hover: color-mix(in srgb, var(--destructive) 90%, transparent);
+  --primary-hover: #51a2ffe5;
+  --destructive-hover: #ff6467e5;
 }
 
 /* Lets Tailwind classes such as bg-primary use the tokens above. */

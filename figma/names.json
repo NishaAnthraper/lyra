@@ -13,7 +13,8 @@
     "State": {
       "values": {
         "disabled": "disabled",
-        "hover": "(CSS hover, no prop)"
+        "hover": "(CSS hover, no prop)",
+        "focus": "(CSS focus, no prop)"
       }
     },
     "Label": {
