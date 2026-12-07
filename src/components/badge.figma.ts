@@ -14,7 +14,7 @@ const text = instance.getString("Badge Text")
 
 export default {
   id: "badge",
-  imports: ['import { Badge } from "lyra"'],
+  imports: ['import { Badge } from "lyra-kit"'],
   example: figma.code`<Badge${variant === "default" ? "" : ` variant="${variant}"`}>${text}</Badge>`,
   metadata: { nestable: true },
 }

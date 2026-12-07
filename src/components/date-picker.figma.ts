@@ -8,7 +8,7 @@ const instance = figma.selectedInstance
 
 export default {
   id: "date-picker",
-  imports: ['import { DatePicker } from "lyra"'],
+  imports: ['import { DatePicker } from "lyra-kit"'],
   example: figma.code`<DatePicker label="Date" placeholder="Pick a date" />`,
   metadata: { nestable: true },
 }

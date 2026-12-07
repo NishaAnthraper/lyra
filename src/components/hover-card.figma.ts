@@ -11,7 +11,7 @@ function text(layer: string) {
 
 export default {
   id: "hover-card",
-  imports: ['import { HoverCard, HoverCardContent, HoverCardDescription, HoverCardHeader, HoverCardTitle, HoverCardTrigger } from "lyra"'],
+  imports: ['import { HoverCard, HoverCardContent, HoverCardDescription, HoverCardHeader, HoverCardTitle, HoverCardTrigger } from "lyra-kit"'],
   example: figma.code`<HoverCard>\n  <HoverCardTrigger href="/page">Link</HoverCardTrigger>\n  <HoverCardContent>\n    <HoverCardHeader>\n      <HoverCardTitle>${text("Hover Card Title")}</HoverCardTitle>\n      <HoverCardDescription>${text("Hover Card Description")}</HoverCardDescription>\n    </HoverCardHeader>\n  </HoverCardContent>\n</HoverCard>`,
   metadata: { nestable: true },
 }

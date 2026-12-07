@@ -11,7 +11,7 @@ const error = invalid ? ' errorMessage="Describe the problem"' : ""
 
 export default {
   id: "checkbox",
-  imports: ['import { Checkbox } from "lyra"'],
+  imports: ['import { Checkbox } from "lyra-kit"'],
   example: figma.code`<Checkbox aria-label="Describe the choice"${checked ? " defaultChecked" : ""}${error}${disabled ? " disabled" : ""} />`,
   metadata: { nestable: true },
 }

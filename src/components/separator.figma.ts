@@ -8,7 +8,7 @@ const orientation = instance.getEnum("Orientation", { horizontal: "horizontal", 
 
 export default {
   id: "separator",
-  imports: ['import { Separator } from "lyra"'],
+  imports: ['import { Separator } from "lyra-kit"'],
   example: figma.code`<Separator${orientation === "vertical" ? ' orientation="vertical"' : ""} />`,
   metadata: { nestable: true },
 }

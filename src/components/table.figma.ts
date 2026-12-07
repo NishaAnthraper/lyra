@@ -15,7 +15,7 @@ const label = instance.getString("Label")
 
 export default {
   id: "table",
-  imports: ['import { TableCell, TableHead } from "lyra"'],
+  imports: ['import { TableCell, TableHead } from "lyra-kit"'],
   example: figma.code`<${part}>${label}</${part}>`,
   metadata: { nestable: true },
 }

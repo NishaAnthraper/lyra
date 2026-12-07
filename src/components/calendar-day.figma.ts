@@ -15,7 +15,7 @@ const state = instance.getEnum("State", {
 
 export default {
   id: "calendar-day",
-  imports: ['import { Calendar } from "lyra"'],
+  imports: ['import { Calendar } from "lyra-kit"'],
   example: figma.code`<Calendar aria-label="Choose a date"${state} />`,
   metadata: { nestable: true },
 }

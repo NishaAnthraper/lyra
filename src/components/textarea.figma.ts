@@ -13,7 +13,7 @@ const attribute = filled ? "defaultValue" : "placeholder"
 
 export default {
   id: "textarea",
-  imports: ['import { Textarea } from "lyra"'],
+  imports: ['import { Textarea } from "lyra-kit"'],
   example: figma.code`<Textarea aria-label="Describe the field" ${attribute}="${text}"${error}${disabled ? " disabled" : ""} />`,
   metadata: { nestable: true },
 }

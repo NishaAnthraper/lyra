@@ -21,7 +21,7 @@ const error = withError && errorLayer.type === "TEXT" ? ` errorMessage="${errorL
 
 export default {
   id: "input-group",
-  imports: ['import { Input } from "lyra"'],
+  imports: ['import { Input } from "lyra-kit"'],
   example: figma.code`<Input label="${label}" ${attribute}="${text}"${help}${error}${disabled ? " disabled" : ""} />`,
   metadata: { nestable: true },
 }

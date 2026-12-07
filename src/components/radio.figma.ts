@@ -12,7 +12,7 @@ const error = invalid ? ' errorMessage="Describe the problem"' : ""
 
 export default {
   id: "radio",
-  imports: ['import { Radio, RadioGroup } from "lyra"'],
+  imports: ['import { Radio, RadioGroup } from "lyra-kit"'],
   example: figma.code`<RadioGroup aria-label="Describe the choice"${checked ? ' defaultValue="option"' : ""}${error}>
   <Radio value="option" label="${label}"${disabled ? " disabled" : ""} />
 </RadioGroup>`,

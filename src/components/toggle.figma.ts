@@ -12,7 +12,7 @@ const showText = instance.getBoolean("Show Text")
 
 export default {
   id: "toggle",
-  imports: ['import { Toggle } from "lyra"'],
+  imports: ['import { Toggle } from "lyra-kit"'],
   example: figma.code`<Toggle${variant}${size}${pressed}${disabled}${showText ? "" : ' aria-label="Name this toggle"'}>${showText ? "Label" : ""}</Toggle>`,
   metadata: { nestable: true },
 }

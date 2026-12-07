@@ -27,7 +27,7 @@ layers.forEach((layer, index) => {
 
 export default {
   id: "radio-group",
-  imports: ['import { Radio, RadioGroup } from "lyra"'],
+  imports: ['import { Radio, RadioGroup } from "lyra-kit"'],
   example: figma.code`<RadioGroup label="${label}"${selected}${help}${error}>${radios}\n</RadioGroup>`,
   metadata: { nestable: true },
 }

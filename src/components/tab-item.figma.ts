@@ -8,7 +8,7 @@ const selected = instance.getEnum("Selected", { on: true, off: false })
 
 export default {
   id: "tab-item",
-  imports: ['import { TabsTab } from "lyra"'],
+  imports: ['import { TabsTab } from "lyra-kit"'],
   example: figma.code`<TabsTab value="${selected ? "selected" : "other"}">Label</TabsTab>`,
   metadata: { nestable: true },
 }

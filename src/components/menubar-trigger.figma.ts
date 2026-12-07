@@ -8,7 +8,7 @@ const label = instance.getString("Label")
 
 export default {
   id: "menubar-trigger",
-  imports: ['import { MenubarTrigger } from "lyra"'],
+  imports: ['import { MenubarTrigger } from "lyra-kit"'],
   example: figma.code`<MenubarTrigger>${label}</MenubarTrigger>`,
   metadata: { nestable: true },
 }

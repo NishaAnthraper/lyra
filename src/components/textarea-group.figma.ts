@@ -21,7 +21,7 @@ const error = withError && errorLayer.type === "TEXT" ? ` errorMessage="${errorL
 
 export default {
   id: "textarea-group",
-  imports: ['import { Textarea } from "lyra"'],
+  imports: ['import { Textarea } from "lyra-kit"'],
   example: figma.code`<Textarea label="${label}" ${attribute}="${text}"${help}${error}${disabled ? " disabled" : ""} />`,
   metadata: { nestable: true },
 }

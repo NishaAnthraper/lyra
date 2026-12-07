@@ -29,7 +29,7 @@ const options = [
 
 export default {
   id: "toaster",
-  imports: ['import { toast, Toaster } from "lyra"'],
+  imports: ['import { toast, Toaster } from "lyra-kit"'],
   example: figma.code`// Once, near the top of your app\n<Toaster aria-label="Notifications"${rich} />\n\n${method}("${title}"${options.length ? `, { ${options.join(", ")} }` : ""})`,
   metadata: { nestable: true },
 }

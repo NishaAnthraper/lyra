@@ -12,7 +12,7 @@ const checked = control.type === "INSTANCE" && control.getEnum("Checked", { on: 
 
 export default {
   id: "switch-group",
-  imports: ['import { Switch } from "lyra"'],
+  imports: ['import { Switch } from "lyra-kit"'],
   example: figma.code`<Switch label="${label}"${checked ? " defaultChecked" : ""} />`,
   metadata: { nestable: true },
 }

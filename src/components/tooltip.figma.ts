@@ -8,7 +8,7 @@ const label = instance.getString("Text")
 
 export default {
   id: "tooltip",
-  imports: ['import { Button, Tooltip, TooltipContent, TooltipTrigger } from "lyra"'],
+  imports: ['import { Button, Tooltip, TooltipContent, TooltipTrigger } from "lyra-kit"'],
   example: figma.code`<Tooltip>\n  <TooltipTrigger render={<Button />}>Trigger</TooltipTrigger>\n  <TooltipContent>${label}</TooltipContent>\n</Tooltip>`,
   metadata: { nestable: true },
 }

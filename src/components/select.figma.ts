@@ -8,7 +8,7 @@ const text = instance.getString("Placeholder")
 
 export default {
   id: "select",
-  imports: ['import { Select, SelectItem } from "lyra"'],
+  imports: ['import { Select, SelectItem } from "lyra-kit"'],
   example: figma.code`<Select aria-label="Name this field" placeholder="${text}">\n  <SelectItem value="one">Option</SelectItem>\n</Select>`,
   metadata: { nestable: true },
 }

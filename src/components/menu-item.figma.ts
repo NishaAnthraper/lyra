@@ -36,7 +36,7 @@ const code = {
 
 export default {
   id: "menu-item",
-  imports: ['import { MenuCheckboxItem, MenuItem, MenuLabel, MenuRadioItem, MenuSeparator } from "lyra"'],
+  imports: ['import { MenuCheckboxItem, MenuItem, MenuLabel, MenuRadioItem, MenuSeparator } from "lyra-kit"'],
   example: figma.code`${code}`,
   metadata: { nestable: true },
 }

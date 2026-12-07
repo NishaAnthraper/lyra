@@ -8,7 +8,7 @@ const instance = figma.selectedInstance
 
 export default {
   id: "menubar",
-  imports: ['import { MenuContent, MenuItem, Menubar, MenubarMenu, MenubarTrigger } from "lyra"'],
+  imports: ['import { MenuContent, MenuItem, Menubar, MenubarMenu, MenubarTrigger } from "lyra-kit"'],
   example: figma.code`<Menubar aria-label="Application">\n  <MenubarMenu>\n    <MenubarTrigger>File</MenubarTrigger>\n    <MenuContent>\n      <MenuItem>Label</MenuItem>\n    </MenuContent>\n  </MenubarMenu>\n</Menubar>`,
   metadata: { nestable: true },
 }

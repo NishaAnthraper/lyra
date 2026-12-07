@@ -13,7 +13,7 @@ const code = instance.getEnum("State", {
 
 export default {
   id: "breadcrumb-item",
-  imports: ['import { BreadcrumbEllipsis, BreadcrumbItem, BreadcrumbLink, BreadcrumbPage, BreadcrumbSeparator } from "lyra"'],
+  imports: ['import { BreadcrumbEllipsis, BreadcrumbItem, BreadcrumbLink, BreadcrumbPage, BreadcrumbSeparator } from "lyra-kit"'],
   example: figma.code`${code}`,
   metadata: { nestable: true },
 }

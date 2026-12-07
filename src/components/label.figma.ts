@@ -9,7 +9,7 @@ const text = instance.getString("Label Text")
 
 export default {
   id: "label",
-  imports: ['import { Label } from "lyra"'],
+  imports: ['import { Label } from "lyra-kit"'],
   example: figma.code`<Label${disabled ? " disabled" : ""}>${text}</Label>`,
   metadata: { nestable: true },
 }

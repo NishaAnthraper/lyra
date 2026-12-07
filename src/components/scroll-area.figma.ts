@@ -8,7 +8,7 @@ const orientation = instance.getEnum("Orientation", { Vertical: "", Horizontal: 
 
 export default {
   id: "scroll-area",
-  imports: ['import { ScrollArea } from "lyra"'],
+  imports: ['import { ScrollArea } from "lyra-kit"'],
   example: figma.code`<ScrollArea aria-label="Name this region"${orientation} className="h-48">\n  Content\n</ScrollArea>`,
   metadata: { nestable: true },
 }

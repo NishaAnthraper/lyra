@@ -8,7 +8,7 @@ const instance = figma.selectedInstance
 
 export default {
   id: "input-otp",
-  imports: ['import { InputOTP } from "lyra"'],
+  imports: ['import { InputOTP } from "lyra-kit"'],
   example: figma.code`<InputOTP aria-label="Verification code" />`,
   metadata: { nestable: true },
 }
