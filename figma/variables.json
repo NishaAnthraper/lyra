@@ -858,11 +858,11 @@
     ],
     "brand/light/primary": [
       "{color/blue/600}",
-      "#111111"
+      "#ca0606"
     ],
     "brand/dark/primary": [
       "{color/blue/400}",
-      "#faf8f4"
+      "#ff5c5c"
     ],
     "brand/light/primary-foreground": [
       "{color/slate/50}",
@@ -874,11 +874,11 @@
     ],
     "brand/light/primary-hover": [
       "{color/blue/700}",
-      "#3d3d3d"
+      "#a30505"
     ],
     "brand/dark/primary-hover": [
       "#51a2ffe5",
-      "#e2ded6"
+      "#ff7a7a"
     ],
     "brand/light/secondary": [
       "{color/slate/100}",
@@ -914,11 +914,11 @@
     ],
     "brand/light/destructive": [
       "{color/red/600}",
-      "#ca0606"
+      "#82181a"
     ],
     "brand/dark/destructive": [
       "{color/red/400}",
-      "#ff5c5c"
+      "#ffa3a3"
     ],
     "brand/light/destructive-foreground": [
       "{color/slate/50}",
@@ -930,19 +930,19 @@
     ],
     "brand/light/destructive-hover": [
       "{color/red/700}",
-      "#a30505"
+      "#5f1214"
     ],
     "brand/dark/destructive-hover": [
       "#ff6467e5",
-      "#ff7a7a"
+      "#ffbcbc"
     ],
     "brand/light/ring": [
       "{color/slate/950}",
-      "#ca0606"
+      "#111111"
     ],
     "brand/dark/ring": [
       "{color/slate/300}",
-      "#ff5c5c"
+      "#faf8f4"
     ],
     "brand/light/sidebar-background": [
       "{color/slate/50}",
@@ -962,11 +962,11 @@
     ],
     "brand/light/sidebar-primary": [
       "{color/slate/900}",
-      "#111111"
+      "#ca0606"
     ],
     "brand/dark/sidebar-primary": [
       "{color/blue/400}",
-      "#faf8f4"
+      "#ff5c5c"
     ],
     "brand/light/sidebar-primary-foreground": [
       "{color/slate/50}",

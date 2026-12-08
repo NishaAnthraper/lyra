@@ -47,20 +47,22 @@ Figma `Brand` mode `Nisha Anthraper`; `data-brand="nisha-anthraper"`.
 | `muted`, `secondary`, `accent` | `#efebe4` (`--slot`) | `#262626` |
 | `muted-foreground` | `#696969` (`--muted`) | `#a8a8a8` |
 | `border`, `input` | `#e2ded6` (`--line`) | `#333333` |
-| `primary` | `#111111` | `#faf8f4` |
+| `primary` | `#ca0606` (`--star`) | `#ff5c5c` |
 | `primary-foreground` | `#faf8f4` | `#111111` |
-| `primary-hover` | `#3d3d3d` (`--text`) | `#e2ded6` |
-| `destructive` | `#ca0606` (`--star`) | `#ff5c5c` |
+| `primary-hover` | `#a30505` | `#ff7a7a` |
+| `destructive` | `#82181a` | `#ffa3a3` |
 | `destructive-foreground` | `#ffffff` | `#111111` |
-| `destructive-hover` | `#a30505` | `#ff7a7a` |
-| `ring` | `#ca0606` | `#ff5c5c` |
-| Sidebar | `#efebe4` surface, `#3d3d3d` text, `#111111` primary | `#1b1b1b` surface, `#d4d0c8` text, `#faf8f4` primary |
+| `destructive-hover` | `#5f1214` | `#ffbcbc` |
+| `ring` | `#111111` | `#faf8f4` |
+| Sidebar | `#efebe4` surface, `#3d3d3d` text, `#ca0606` primary | `#1b1b1b` surface, `#d4d0c8` text, `#ff5c5c` primary |
 | Sans (UI) | Instrument Sans | Instrument Sans |
 | Serif (display) | EB Garamond | EB Garamond |
 | Radius | `radius/none` (0px) | `radius/none` (0px) |
 
 Choices made where the site does not decide (D-30):
-- **`primary` is the ink, not the red.** The site's actions (links, outlined buttons, the current page) are ink. Its red is a small accent. The red is used for `ring` and `destructive`, so it still shows. If the red should be the main action color instead, change `brand/light/primary`, `brand/dark/primary` and their foregrounds, then `destructive` needs a different color so the two do not look alike.
+- **`primary` is the site's red.** The red is the brand's accent, so it fills the main action (Button, Switch on, Checkbox on, Badge, sidebar primary). The site itself keeps red to the logo and a few panels and sets links in ink, so this is a choice for Lyra's filled components, made at the brand owner's request.
+- **`destructive` is a deeper red (`#82181a`, light) or a light pink-red (`#ffa3a3`, dark), so it does not read as `primary`.** The two reds are still close in hue. Destructive actions must keep their words and icons (for example "Delete"), never rely on color alone. Red on destructive vs primary is 1.69:1 in light mode.
+- **`ring` is ink (light) or paper (dark)**, because a red focus ring on a red button would disappear.
 - **The site has no filled buttons, switches or inputs**, so those are Lyra's shapes in the brand's colors, not copies of anything on the site.
 - **Square corners.** The site uses 0px radius. Lyra's corners follow `radius`, so rectangles go square. Shapes that are round by design (Switch, Badge, Avatar) stay round.
 - **Display type.** The site sets headings in EB Garamond. Lyra's components use only the sans font, so the serif is available as `--font-family-serif` for the app to use on headings.

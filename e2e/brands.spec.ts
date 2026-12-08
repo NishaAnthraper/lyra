@@ -36,7 +36,7 @@ async function look(page: import("@playwright/test").Page, setup: Where, brand: 
 
 const expected = {
   lyra: { light: "rgb(21, 93, 252)", dark: "rgb(81, 162, 255)" },
-  "nisha-anthraper": { light: "rgb(17, 17, 17)", dark: "rgb(250, 248, 244)" },
+  "nisha-anthraper": { light: "rgb(202, 6, 6)", dark: "rgb(255, 92, 92)" },
 }
 
 for (const setup of ["html", "nested-theme", "nested-brand"] as const) {
