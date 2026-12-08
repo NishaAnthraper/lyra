@@ -41,7 +41,7 @@ function Preview() {
   }
   // Lyra is the default brand, so it has no data-brand attribute.
   const switchBrand = () => {
-    const next = brand === "lyra" ? "anthraper-labs" : "lyra"
+    const next = brand === "lyra" ? "nisha-anthraper" : "lyra"
     if (next === "lyra") delete document.documentElement.dataset.brand
     else document.documentElement.dataset.brand = next
     setBrand(next)
@@ -54,7 +54,7 @@ function Preview() {
           Switch to {theme === "light" ? "Dark" : "Light"}
         </Button>
         <Button variant="outline" onClick={switchBrand}>
-          Switch to {brand === "lyra" ? "Anthraper Labs" : "Lyra"}
+          Switch to {brand === "lyra" ? "Nisha Anthraper" : "Lyra"}
         </Button>
       </div>
       {variants.map((variant) => <Row key={variant} variant={variant} />)}

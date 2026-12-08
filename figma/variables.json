@@ -434,7 +434,8 @@
     "color/rose/800": "#a50036",
     "color/rose/900": "#8b0836",
     "color/rose/950": "#4d0218",
-    "font/family/ibm-plex-sans": "IBM Plex Sans"
+    "font/family/eb-garamond": "EB Garamond",
+    "font/family/instrument-sans": "Instrument Sans"
   },
   "Theme": {
     "radius": [
@@ -777,35 +778,35 @@
   "Brand": {
     "brand/light/background": [
       "{color/white}",
-      "#ffffff"
+      "#faf8f4"
     ],
     "brand/dark/background": [
       "{color/slate/950}",
-      "#0f0f0f"
+      "#111111"
     ],
     "brand/light/foreground": [
       "{color/slate/950}",
-      "#161616"
+      "#111111"
     ],
     "brand/dark/foreground": [
       "{color/slate/50}",
-      "#f9f9f9"
+      "#faf8f4"
     ],
     "brand/light/card": [
       "{color/white}",
-      "#f9f9f9"
+      "#ffffff"
     ],
     "brand/dark/card": [
       "{color/slate/950}",
-      "#1a1a1a"
+      "#1b1b1b"
     ],
     "brand/light/card-foreground": [
       "{color/slate/950}",
-      "#161616"
+      "#111111"
     ],
     "brand/dark/card-foreground": [
       "{color/slate/50}",
-      "#f9f9f9"
+      "#faf8f4"
     ],
     "brand/light/popover": [
       "{color/white}",
@@ -813,111 +814,111 @@
     ],
     "brand/dark/popover": [
       "{color/slate/950}",
-      "#1a1a1a"
+      "#1b1b1b"
     ],
     "brand/light/popover-foreground": [
       "{color/slate/950}",
-      "#161616"
+      "#111111"
     ],
     "brand/dark/popover-foreground": [
       "{color/slate/50}",
-      "#f9f9f9"
+      "#faf8f4"
     ],
     "brand/light/muted": [
       "{color/slate/100}",
-      "#f5f5f5"
+      "#efebe4"
     ],
     "brand/dark/muted": [
       "{color/slate/800}",
-      "#232323"
+      "#262626"
     ],
     "brand/light/muted-foreground": [
       "{color/slate/600}",
-      "#525252"
+      "#696969"
     ],
     "brand/dark/muted-foreground": [
       "{color/slate/400}",
-      "#a2a2a2"
+      "#a8a8a8"
     ],
     "brand/light/border": [
       "{color/slate/200}",
-      "#e4e4e4"
+      "#e2ded6"
     ],
     "brand/dark/border": [
       "{color/slate/800}",
-      "#2a2a2a"
+      "#333333"
     ],
     "brand/light/input": [
       "{color/slate/200}",
-      "#e4e4e4"
+      "#e2ded6"
     ],
     "brand/dark/input": [
       "{color/slate/800}",
-      "#2a2a2a"
+      "#333333"
     ],
     "brand/light/primary": [
       "{color/blue/600}",
-      "#13139e"
+      "#111111"
     ],
     "brand/dark/primary": [
       "{color/blue/400}",
-      "#9e9e14"
+      "#faf8f4"
     ],
     "brand/light/primary-foreground": [
       "{color/slate/50}",
-      "#ffffff"
+      "#faf8f4"
     ],
     "brand/dark/primary-foreground": [
       "{color/slate/950}",
-      "#0f0f0f"
+      "#111111"
     ],
     "brand/light/primary-hover": [
       "{color/blue/700}",
-      "#111188"
+      "#3d3d3d"
     ],
     "brand/dark/primary-hover": [
       "#51a2ffe5",
-      "#a8a82c"
+      "#e2ded6"
     ],
     "brand/light/secondary": [
       "{color/slate/100}",
-      "#f5f5f5"
+      "#efebe4"
     ],
     "brand/dark/secondary": [
       "{color/slate/800}",
-      "#232323"
+      "#262626"
     ],
     "brand/light/secondary-foreground": [
       "{color/slate/900}",
-      "#161616"
+      "#111111"
     ],
     "brand/dark/secondary-foreground": [
       "{color/slate/50}",
-      "#f9f9f9"
+      "#faf8f4"
     ],
     "brand/light/accent": [
       "{color/slate/100}",
-      "#f5f5f5"
+      "#efebe4"
     ],
     "brand/dark/accent": [
       "{color/slate/800}",
-      "#232323"
+      "#262626"
     ],
     "brand/light/accent-foreground": [
       "{color/slate/900}",
-      "#161616"
+      "#111111"
     ],
     "brand/dark/accent-foreground": [
       "{color/slate/50}",
-      "#f9f9f9"
+      "#faf8f4"
     ],
     "brand/light/destructive": [
       "{color/red/600}",
-      "#cb3939"
+      "#ca0606"
     ],
     "brand/dark/destructive": [
       "{color/red/400}",
-      "#ee4444"
+      "#ff5c5c"
     ],
     "brand/light/destructive-foreground": [
       "{color/slate/50}",
@@ -925,79 +926,83 @@
     ],
     "brand/dark/destructive-foreground": [
       "{color/slate/950}",
-      "#0f0f0f"
+      "#111111"
     ],
     "brand/light/destructive-hover": [
       "{color/red/700}",
-      "#a92d2d"
+      "#a30505"
     ],
     "brand/dark/destructive-hover": [
       "#ff6467e5",
-      "#f26a6a"
+      "#ff7a7a"
     ],
     "brand/light/ring": [
       "{color/slate/950}",
-      "#13139e"
+      "#ca0606"
     ],
     "brand/dark/ring": [
       "{color/slate/300}",
-      "#9e9e14"
+      "#ff5c5c"
     ],
     "brand/light/sidebar-background": [
       "{color/slate/50}",
-      "#f9f9f9"
+      "#efebe4"
     ],
     "brand/dark/sidebar-background": [
       "{color/slate/950}",
-      "#1a1a1a"
+      "#1b1b1b"
     ],
     "brand/light/sidebar-foreground": [
       "{color/slate/700}",
-      "#525252"
+      "#3d3d3d"
     ],
     "brand/dark/sidebar-foreground": [
       "{color/slate/300}",
-      "#a2a2a2"
+      "#d4d0c8"
     ],
     "brand/light/sidebar-primary": [
       "{color/slate/900}",
-      "#13139e"
+      "#111111"
     ],
     "brand/dark/sidebar-primary": [
       "{color/blue/400}",
-      "#9e9e14"
+      "#faf8f4"
     ],
     "brand/light/sidebar-primary-foreground": [
       "{color/slate/50}",
-      "#ffffff"
+      "#faf8f4"
     ],
     "brand/dark/sidebar-primary-foreground": [
       "{color/slate/950}",
-      "#0f0f0f"
+      "#111111"
     ],
     "brand/light/sidebar-accent": [
       "{color/slate/100}",
-      "#f5f5f5"
+      "#e2ded6"
     ],
     "brand/dark/sidebar-accent": [
       "{color/slate/800}",
-      "#232323"
+      "#262626"
     ],
     "brand/light/sidebar-accent-foreground": [
       "{color/slate/900}",
-      "#161616"
+      "#111111"
     ],
     "brand/dark/sidebar-accent-foreground": [
       "{color/slate/50}",
-      "#f9f9f9"
+      "#faf8f4"
     ],
     "brand/radius": [
       "{radius/lg}",
-      "{radius/lg}"
+      "{radius/none}"
     ],
     "brand/font/sans": [
       "{font/family/sans}",
-      "{font/family/ibm-plex-sans}"
+      "{font/family/instrument-sans}"
+    ],
+    "brand/font/serif": [
+      "{font/family/serif}",
+      "{font/family/eb-garamond}"
     ]
   },
   "Modes": {
@@ -1007,7 +1012,7 @@
     ],
     "Brand": [
       "Lyra",
-      "Anthraper Labs"
+      "Nisha Anthraper"
     ],
     "Primitives": [
       "Default"

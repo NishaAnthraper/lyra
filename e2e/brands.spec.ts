@@ -36,16 +36,16 @@ async function look(page: import("@playwright/test").Page, setup: Where, brand: 
 
 const expected = {
   lyra: { light: "rgb(21, 93, 252)", dark: "rgb(81, 162, 255)" },
-  "anthraper-labs": { light: "rgb(19, 19, 158)", dark: "rgb(158, 158, 20)" },
+  "nisha-anthraper": { light: "rgb(17, 17, 17)", dark: "rgb(250, 248, 244)" },
 }
 
 for (const setup of ["html", "nested-theme", "nested-brand"] as const) {
   for (const theme of ["light", "dark"] as const) {
-    test(`Anthraper Labs primary is right (${setup}, ${theme})`, async ({ page }) => {
+    test(`Nisha Anthraper primary is right (${setup}, ${theme})`, async ({ page }) => {
       await page.goto("/")
-      const result = await look(page, setup, "anthraper-labs", theme)
-      expect(result.primary).toBe(expected["anthraper-labs"][theme])
-      expect(result.font).toContain("IBM Plex Sans")
+      const result = await look(page, setup, "nisha-anthraper", theme)
+      expect(result.primary).toBe(expected["nisha-anthraper"][theme])
+      expect(result.font).toContain("Instrument Sans")
     })
     test(`Lyra stays the default without a brand (${setup}, ${theme})`, async ({ page }) => {
       await page.goto("/")
@@ -55,3 +55,25 @@ for (const setup of ["html", "nested-theme", "nested-brand"] as const) {
     })
   }
 }
+
+// The brand's radius reaches a real component, and a radius of 0 does not go negative in the smaller steps.
+test("Button corners follow the brand's radius", async ({ page }) => {
+  await page.goto("/")
+  const button = page.getByRole("button", { name: "Medium" }).first()
+  const radius = () => button.evaluate((el) => getComputedStyle(el).borderTopLeftRadius)
+  expect(await radius()).toBe("8px")
+  await page.evaluate(() => (document.documentElement.dataset.brand = "nisha-anthraper"))
+  // Components animate style changes, so wait for the value to settle instead of reading it mid-way.
+  await expect.poll(radius).toBe("0px")
+  // The smaller steps are the radius minus a few pixels, so they must stop at 0 rather than go negative.
+  const steps = await page.evaluate(() =>
+    ["rounded-md", "rounded-sm"].map((name) => {
+      const probe = document.body.appendChild(document.createElement("i"))
+      probe.className = name
+      const value = getComputedStyle(probe).borderTopLeftRadius
+      probe.remove()
+      return value
+    }),
+  )
+  expect(steps).toEqual(["0px", "0px"])
+})

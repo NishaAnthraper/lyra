@@ -51,7 +51,7 @@ export function themeCss() {
       Object.entries(roles)
         .filter(([, values]) => values[theme].startsWith("{brand/"))
         .map(([name, values]) => [cssName(name), role(brandValue(values[theme], brand))])
-    const font = [["--font-family-sans", role(brandValue("{brand/font/sans}", brand))]]
+    const font = ["sans", "serif"].map((kind) => [`--font-family-${kind}`, role(brandValue(`{brand/font/${kind}}`, brand))])
     const at = `[data-brand="${slug}"]`
     const light = `${at}:not([data-theme="dark"]),\n${at} [data-theme="light"]`
     const dark = `${at}[data-theme="dark"],\n${at} [data-theme="dark"],\n[data-theme="dark"] ${at}:not([data-theme="light"])`
