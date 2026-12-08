@@ -33,17 +33,28 @@ function Row({ variant }: { variant: NonNullable<ButtonProps["variant"]> }) {
 
 function Preview() {
   const [theme, setTheme] = useState("light")
+  const [brand, setBrand] = useState("lyra")
   const toggle = () => {
     const next = theme === "light" ? "dark" : "light"
     document.documentElement.dataset.theme = next
     setTheme(next)
   }
+  // Lyra is the default brand, so it has no data-brand attribute.
+  const switchBrand = () => {
+    const next = brand === "lyra" ? "nisha-anthraper" : "lyra"
+    if (next === "lyra") delete document.documentElement.dataset.brand
+    else document.documentElement.dataset.brand = next
+    setBrand(next)
+  }
 
   return (
     <main className="flex flex-col gap-6 p-8">
-      <div>
+      <div className="flex gap-2">
         <Button variant="outline" onClick={toggle}>
           Switch to {theme === "light" ? "Dark" : "Light"}
+        </Button>
+        <Button variant="outline" onClick={switchBrand}>
+          Switch to {brand === "lyra" ? "Nisha Anthraper" : "Lyra"}
         </Button>
       </div>
       {variants.map((variant) => <Row key={variant} variant={variant} />)}

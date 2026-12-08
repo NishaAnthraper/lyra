@@ -24,6 +24,16 @@ function primitive(name, value) {
 // "{color/white}" points at another token; anything else is a color value.
 const role = (value) => (value.startsWith("{") ? `var(${cssName(value.slice(1, -1))})` : value)
 
+// A Theme role may point at a Brand variable. A brand is one mode of the Brand collection;
+// the first mode is the default brand, so its values are the plain Light and Dark themes below.
+const brandNames = figma.Modes?.Brand ?? []
+const brandValue = (value, brand = 0) => {
+  if (!value.startsWith("{brand/")) return value
+  const modes = figma.Brand[value.slice(1, -1)]
+  return brandValue(Array.isArray(modes) ? modes[brand] : modes, brand)
+}
+export const brandSlug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")
+
 const shadow = (layers) =>
   layers
     .map((l) => `${l.type === "INNER_SHADOW" ? "inset " : ""}${l.x}px ${l.y}px ${l.blur}px ${l.spread}px ${l.color}`)
@@ -33,7 +43,32 @@ export function themeCss() {
   const roles = figma.Theme
   const colorRoles = Object.keys(roles).filter((name) => name !== "radius")
   const lines = (list) => list.map(([name, value]) => `  ${name}: ${value};`).join("\n")
-  const mode = (index) => lines(Object.entries(roles).map(([name, values]) => [cssName(name), role(values[index])]))
+  const mode = (index) => lines(Object.entries(roles).map(([name, values]) => [cssName(name), role(brandValue(values[index]))]))
+  // One block pair per extra brand: only the roles the brand owns, in Light and Dark.
+  const brandBlock = (brand, index) => {
+    const slug = brandSlug(brandNames[brand])
+    const own = (theme) =>
+      Object.entries(roles)
+        .filter(([, values]) => values[theme].startsWith("{brand/"))
+        .map(([name, values]) => [cssName(name), role(brandValue(values[theme], brand))])
+    const font = ["sans", "serif"].map((kind) => [`--font-family-${kind}`, role(brandValue(`{brand/font/${kind}}`, brand))])
+    const at = `[data-brand="${slug}"]`
+    const light = `${at}:not([data-theme="dark"]),\n${at} [data-theme="light"]`
+    const dark = `${at}[data-theme="dark"],\n${at} [data-theme="dark"],\n[data-theme="dark"] ${at}:not([data-theme="light"])`
+    return `/* Brand ${slug}: light */
+${light} {
+  color-scheme: light;
+${lines([...own(0), ...font])}
+}
+
+/* Brand ${slug}: dark */
+${dark} {
+  color-scheme: dark;
+${lines([...own(1), ...font])}
+}
+`
+  }
+  const brandCss = brandNames.slice(1).map((_, i) => "\n" + brandBlock(i + 1, i + 1)).join("")
   // "shadow/none" is invisible in Figma, so it is written as no shadow.
   const shadows = Object.entries(figma.Effects).map(([name, layers]) => [
     cssName(name),
@@ -59,7 +94,7 @@ ${mode(0)}
   color-scheme: dark;
 ${mode(1)}
 }
-
+${brandCss}
 /* Lets Tailwind classes such as bg-primary use the tokens above. */
 @theme inline {
 ${lines(colorRoles.map((name) => [`--color-${name}`, `var(--${name})`]))}

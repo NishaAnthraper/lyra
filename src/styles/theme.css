@@ -436,6 +436,8 @@
   --color-rose-800: #a50036;
   --color-rose-900: #8b0836;
   --color-rose-950: #4d0218;
+  --font-family-eb-garamond: "EB Garamond";
+  --font-family-instrument-sans: "Instrument Sans";
 }
 
 /* Theme: light */
@@ -543,6 +545,79 @@
   --toast-error: var(--color-red-950);
   --toast-error-border: var(--color-red-800);
   --toast-error-foreground: var(--color-red-300);
+}
+
+/* Brand nisha-anthraper: light */
+[data-brand="nisha-anthraper"]:not([data-theme="dark"]),
+[data-brand="nisha-anthraper"] [data-theme="light"] {
+  color-scheme: light;
+  --radius: var(--radius-none);
+  --background: #faf8f4;
+  --foreground: #111111;
+  --muted: #efebe4;
+  --muted-foreground: #696969;
+  --card: #ffffff;
+  --card-foreground: #111111;
+  --popover: #ffffff;
+  --popover-foreground: #111111;
+  --border: #e2ded6;
+  --input: #e2ded6;
+  --primary: #ca0606;
+  --primary-foreground: #faf8f4;
+  --secondary: #efebe4;
+  --secondary-foreground: #111111;
+  --accent: #efebe4;
+  --accent-foreground: #111111;
+  --destructive: #82181a;
+  --destructive-foreground: #ffffff;
+  --ring: #111111;
+  --sidebar-background: #efebe4;
+  --sidebar-foreground: #3d3d3d;
+  --sidebar-primary: #ca0606;
+  --sidebar-primary-foreground: #faf8f4;
+  --sidebar-accent: #e2ded6;
+  --sidebar-accent-foreground: #111111;
+  --primary-hover: #a30505;
+  --destructive-hover: #5f1214;
+  --font-family-sans: var(--font-family-instrument-sans);
+  --font-family-serif: var(--font-family-eb-garamond);
+}
+
+/* Brand nisha-anthraper: dark */
+[data-brand="nisha-anthraper"][data-theme="dark"],
+[data-brand="nisha-anthraper"] [data-theme="dark"],
+[data-theme="dark"] [data-brand="nisha-anthraper"]:not([data-theme="light"]) {
+  color-scheme: dark;
+  --radius: var(--radius-none);
+  --background: #111111;
+  --foreground: #faf8f4;
+  --muted: #262626;
+  --muted-foreground: #a8a8a8;
+  --card: #1b1b1b;
+  --card-foreground: #faf8f4;
+  --popover: #1b1b1b;
+  --popover-foreground: #faf8f4;
+  --border: #333333;
+  --input: #333333;
+  --primary: #ff5c5c;
+  --primary-foreground: #111111;
+  --secondary: #262626;
+  --secondary-foreground: #faf8f4;
+  --accent: #262626;
+  --accent-foreground: #faf8f4;
+  --destructive: #ffa3a3;
+  --destructive-foreground: #111111;
+  --ring: #faf8f4;
+  --sidebar-background: #1b1b1b;
+  --sidebar-foreground: #d4d0c8;
+  --sidebar-primary: #ff5c5c;
+  --sidebar-primary-foreground: #111111;
+  --sidebar-accent: #262626;
+  --sidebar-accent-foreground: #faf8f4;
+  --primary-hover: #ff7a7a;
+  --destructive-hover: #ffbcbc;
+  --font-family-sans: var(--font-family-instrument-sans);
+  --font-family-serif: var(--font-family-eb-garamond);
 }
 
 /* Lets Tailwind classes such as bg-primary use the tokens above. */
