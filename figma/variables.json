@@ -433,88 +433,89 @@
     "color/rose/700": "#c70036",
     "color/rose/800": "#a50036",
     "color/rose/900": "#8b0836",
-    "color/rose/950": "#4d0218"
+    "color/rose/950": "#4d0218",
+    "font/family/ibm-plex-sans": "IBM Plex Sans"
   },
   "Theme": {
     "radius": [
-      "{radius/lg}",
-      "{radius/lg}"
+      "{brand/radius}",
+      "{brand/radius}"
     ],
     "background": [
-      "{color/white}",
-      "{color/slate/950}"
+      "{brand/light/background}",
+      "{brand/dark/background}"
     ],
     "foreground": [
-      "{color/slate/950}",
-      "{color/slate/50}"
+      "{brand/light/foreground}",
+      "{brand/dark/foreground}"
     ],
     "muted": [
-      "{color/slate/100}",
-      "{color/slate/800}"
+      "{brand/light/muted}",
+      "{brand/dark/muted}"
     ],
     "muted-foreground": [
-      "{color/slate/600}",
-      "{color/slate/400}"
+      "{brand/light/muted-foreground}",
+      "{brand/dark/muted-foreground}"
     ],
     "card": [
-      "{color/white}",
-      "{color/slate/950}"
+      "{brand/light/card}",
+      "{brand/dark/card}"
     ],
     "card-foreground": [
-      "{color/slate/950}",
-      "{color/slate/50}"
+      "{brand/light/card-foreground}",
+      "{brand/dark/card-foreground}"
     ],
     "popover": [
-      "{color/white}",
-      "{color/slate/950}"
+      "{brand/light/popover}",
+      "{brand/dark/popover}"
     ],
     "popover-foreground": [
-      "{color/slate/950}",
-      "{color/slate/50}"
+      "{brand/light/popover-foreground}",
+      "{brand/dark/popover-foreground}"
     ],
     "border": [
-      "{color/slate/200}",
-      "{color/slate/800}"
+      "{brand/light/border}",
+      "{brand/dark/border}"
     ],
     "input": [
-      "{color/slate/200}",
-      "{color/slate/800}"
+      "{brand/light/input}",
+      "{brand/dark/input}"
     ],
     "primary": [
-      "{color/blue/600}",
-      "{color/blue/400}"
+      "{brand/light/primary}",
+      "{brand/dark/primary}"
     ],
     "primary-foreground": [
-      "{color/slate/50}",
-      "{color/slate/950}"
+      "{brand/light/primary-foreground}",
+      "{brand/dark/primary-foreground}"
     ],
     "secondary": [
-      "{color/slate/100}",
-      "{color/slate/800}"
+      "{brand/light/secondary}",
+      "{brand/dark/secondary}"
     ],
     "secondary-foreground": [
-      "{color/slate/900}",
-      "{color/slate/50}"
+      "{brand/light/secondary-foreground}",
+      "{brand/dark/secondary-foreground}"
     ],
     "accent": [
-      "{color/slate/100}",
-      "{color/slate/800}"
+      "{brand/light/accent}",
+      "{brand/dark/accent}"
     ],
     "accent-foreground": [
-      "{color/slate/900}",
-      "{color/slate/50}"
+      "{brand/light/accent-foreground}",
+      "{brand/dark/accent-foreground}"
     ],
     "destructive": [
-      "{color/red/600}",
-      "{color/red/400}"
+      "{brand/light/destructive}",
+      "{brand/dark/destructive}"
     ],
     "destructive-foreground": [
-      "{color/slate/50}",
-      "{color/slate/950}"
+      "{brand/light/destructive-foreground}",
+      "{brand/dark/destructive-foreground}"
     ],
     "ring": [
-      "{color/slate/950}",
-      "{color/slate/300}"
+      "{brand/light/ring}",
+      "{brand/dark/ring}"
     ],
     "chart-1": [
       "#e76e50",
@@ -537,28 +538,28 @@
       "#f4a462"
     ],
     "sidebar-background": [
-      "{color/slate/50}",
-      "{color/slate/950}"
+      "{brand/light/sidebar-background}",
+      "{brand/dark/sidebar-background}"
     ],
     "sidebar-foreground": [
-      "{color/slate/700}",
-      "{color/slate/300}"
+      "{brand/light/sidebar-foreground}",
+      "{brand/dark/sidebar-foreground}"
     ],
     "sidebar-primary": [
-      "{color/slate/900}",
-      "{color/blue/400}"
+      "{brand/light/sidebar-primary}",
+      "{brand/dark/sidebar-primary}"
     ],
     "sidebar-primary-foreground": [
-      "{color/slate/50}",
-      "{color/slate/950}"
+      "{brand/light/sidebar-primary-foreground}",
+      "{brand/dark/sidebar-primary-foreground}"
     ],
     "sidebar-accent": [
-      "{color/slate/100}",
-      "{color/slate/800}"
+      "{brand/light/sidebar-accent}",
+      "{brand/dark/sidebar-accent}"
     ],
     "sidebar-accent-foreground": [
-      "{color/slate/900}",
-      "{color/slate/50}"
+      "{brand/light/sidebar-accent-foreground}",
+      "{brand/dark/sidebar-accent-foreground}"
     ],
     "sidebar-border": [
       "{border}",
@@ -569,12 +570,12 @@
       "{primary}"
     ],
     "primary-hover": [
-      "{color/blue/700}",
-      "#51a2ffe5"
+      "{brand/light/primary-hover}",
+      "{brand/dark/primary-hover}"
     ],
     "destructive-hover": [
-      "{color/red/700}",
-      "#ff6467e5"
+      "{brand/light/destructive-hover}",
+      "{brand/dark/destructive-hover}"
     ],
     "overlay": [
       "#00000080",
@@ -771,6 +772,245 @@
         "spread": 0,
         "color": "#000000ff"
       }
+    ]
+  },
+  "Brand": {
+    "brand/light/background": [
+      "{color/white}",
+      "#ffffff"
+    ],
+    "brand/dark/background": [
+      "{color/slate/950}",
+      "#0f0f0f"
+    ],
+    "brand/light/foreground": [
+      "{color/slate/950}",
+      "#161616"
+    ],
+    "brand/dark/foreground": [
+      "{color/slate/50}",
+      "#f9f9f9"
+    ],
+    "brand/light/card": [
+      "{color/white}",
+      "#f9f9f9"
+    ],
+    "brand/dark/card": [
+      "{color/slate/950}",
+      "#1a1a1a"
+    ],
+    "brand/light/card-foreground": [
+      "{color/slate/950}",
+      "#161616"
+    ],
+    "brand/dark/card-foreground": [
+      "{color/slate/50}",
+      "#f9f9f9"
+    ],
+    "brand/light/popover": [
+      "{color/white}",
+      "#ffffff"
+    ],
+    "brand/dark/popover": [
+      "{color/slate/950}",
+      "#1a1a1a"
+    ],
+    "brand/light/popover-foreground": [
+      "{color/slate/950}",
+      "#161616"
+    ],
+    "brand/dark/popover-foreground": [
+      "{color/slate/50}",
+      "#f9f9f9"
+    ],
+    "brand/light/muted": [
+      "{color/slate/100}",
+      "#f5f5f5"
+    ],
+    "brand/dark/muted": [
+      "{color/slate/800}",
+      "#232323"
+    ],
+    "brand/light/muted-foreground": [
+      "{color/slate/600}",
+      "#525252"
+    ],
+    "brand/dark/muted-foreground": [
+      "{color/slate/400}",
+      "#a2a2a2"
+    ],
+    "brand/light/border": [
+      "{color/slate/200}",
+      "#e4e4e4"
+    ],
+    "brand/dark/border": [
+      "{color/slate/800}",
+      "#2a2a2a"
+    ],
+    "brand/light/input": [
+      "{color/slate/200}",
+      "#e4e4e4"
+    ],
+    "brand/dark/input": [
+      "{color/slate/800}",
+      "#2a2a2a"
+    ],
+    "brand/light/primary": [
+      "{color/blue/600}",
+      "#13139e"
+    ],
+    "brand/dark/primary": [
+      "{color/blue/400}",
+      "#9e9e14"
+    ],
+    "brand/light/primary-foreground": [
+      "{color/slate/50}",
+      "#ffffff"
+    ],
+    "brand/dark/primary-foreground": [
+      "{color/slate/950}",
+      "#0f0f0f"
+    ],
+    "brand/light/primary-hover": [
+      "{color/blue/700}",
+      "#111188"
+    ],
+    "brand/dark/primary-hover": [
+      "#51a2ffe5",
+      "#a8a82c"
+    ],
+    "brand/light/secondary": [
+      "{color/slate/100}",
+      "#f5f5f5"
+    ],
+    "brand/dark/secondary": [
+      "{color/slate/800}",
+      "#232323"
+    ],
+    "brand/light/secondary-foreground": [
+      "{color/slate/900}",
+      "#161616"
+    ],
+    "brand/dark/secondary-foreground": [
+      "{color/slate/50}",
+      "#f9f9f9"
+    ],
+    "brand/light/accent": [
+      "{color/slate/100}",
+      "#f5f5f5"
+    ],
+    "brand/dark/accent": [
+      "{color/slate/800}",
+      "#232323"
+    ],
+    "brand/light/accent-foreground": [
+      "{color/slate/900}",
+      "#161616"
+    ],
+    "brand/dark/accent-foreground": [
+      "{color/slate/50}",
+      "#f9f9f9"
+    ],
+    "brand/light/destructive": [
+      "{color/red/600}",
+      "#cb3939"
+    ],
+    "brand/dark/destructive": [
+      "{color/red/400}",
+      "#ee4444"
+    ],
+    "brand/light/destructive-foreground": [
+      "{color/slate/50}",
+      "#ffffff"
+    ],
+    "brand/dark/destructive-foreground": [
+      "{color/slate/950}",
+      "#0f0f0f"
+    ],
+    "brand/light/destructive-hover": [
+      "{color/red/700}",
+      "#a92d2d"
+    ],
+    "brand/dark/destructive-hover": [
+      "#ff6467e5",
+      "#f26a6a"
+    ],
+    "brand/light/ring": [
+      "{color/slate/950}",
+      "#13139e"
+    ],
+    "brand/dark/ring": [
+      "{color/slate/300}",
+      "#9e9e14"
+    ],
+    "brand/light/sidebar-background": [
+      "{color/slate/50}",
+      "#f9f9f9"
+    ],
+    "brand/dark/sidebar-background": [
+      "{color/slate/950}",
+      "#1a1a1a"
+    ],
+    "brand/light/sidebar-foreground": [
+      "{color/slate/700}",
+      "#525252"
+    ],
+    "brand/dark/sidebar-foreground": [
+      "{color/slate/300}",
+      "#a2a2a2"
+    ],
+    "brand/light/sidebar-primary": [
+      "{color/slate/900}",
+      "#13139e"
+    ],
+    "brand/dark/sidebar-primary": [
+      "{color/blue/400}",
+      "#9e9e14"
+    ],
+    "brand/light/sidebar-primary-foreground": [
+      "{color/slate/50}",
+      "#ffffff"
+    ],
+    "brand/dark/sidebar-primary-foreground": [
+      "{color/slate/950}",
+      "#0f0f0f"
+    ],
+    "brand/light/sidebar-accent": [
+      "{color/slate/100}",
+      "#f5f5f5"
+    ],
+    "brand/dark/sidebar-accent": [
+      "{color/slate/800}",
+      "#232323"
+    ],
+    "brand/light/sidebar-accent-foreground": [
+      "{color/slate/900}",
+      "#161616"
+    ],
+    "brand/dark/sidebar-accent-foreground": [
+      "{color/slate/50}",
+      "#f9f9f9"
+    ],
+    "brand/radius": [
+      "{radius/lg}",
+      "{radius/lg}"
+    ],
+    "brand/font/sans": [
+      "{font/family/sans}",
+      "{font/family/ibm-plex-sans}"
+    ]
+  },
+  "Modes": {
+    "Theme": [
+      "Light",
+      "Dark"
+    ],
+    "Brand": [
+      "Lyra",
+      "Anthraper Labs"
+    ],
+    "Primitives": [
+      "Default"
     ]
   }
 }

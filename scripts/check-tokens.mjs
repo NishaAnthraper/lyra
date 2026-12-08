@@ -25,6 +25,18 @@ for (const name of Object.keys(figma.Theme)) {
   }
 }
 
+// Each extra brand overrides some roles on top of the default themes, so check the merged result.
+for (const [, slug] of css.matchAll(/\/\* Brand ([\w-]+): light \*\//g)) {
+  for (const mode of ["light", "dark"]) {
+    themes[`${slug} ${mode}`] = { ...themes[mode], ...block(`Brand ${slug}: ${mode}`) }
+  }
+}
+for (const name of Object.keys(figma.Theme)) {
+  for (const [mode, values] of Object.entries(themes)) {
+    if (!(cssName(name) in values)) failures.push(`Missing ${mode} role ${name}`)
+  }
+}
+
 // Resolve a token to red, green, blue, alpha.
 function color(value, theme) {
   const alias = value.match(/^var\((--[\w-]+)\)$/)
@@ -102,4 +114,4 @@ if (failures.length) {
   console.error(`FAILED:\n  ${failures.join("\n  ")}`)
   process.exit(1)
 }
-console.log(`Tokens OK: ${Object.keys(figma.Primitives).length} primitives, ${Object.keys(figma.Theme).length} roles.`)
+console.log(`Tokens OK: ${Object.keys(figma.Primitives).length} primitives, ${Object.keys(figma.Theme).length} roles, ${Object.keys(themes).length / 2} brand(s).`)

@@ -18,6 +18,7 @@ for (const c of collections) {
     out[c.name][byId[id].name] = values.length === 1 ? values[0] : values
   }
 }
+out.Modes = Object.fromEntries(collections.map((c) => [c.name, c.modes.map((m) => m.name)]))
 out.Effects = {}
 for (const style of await figma.getLocalEffectStylesAsync()) {
   if (!style.name.includes("shadow")) continue

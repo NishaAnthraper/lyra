@@ -77,6 +77,16 @@ dark.addEventListener("change", apply)
 apply()
 ```
 
+## Brands
+
+Lyra is the default brand. Other brands change colors, the font and the corner radius, and nothing else. Set `data-brand` next to `data-theme`:
+
+```html
+<html data-brand="anthraper-labs" data-theme="dark">
+```
+
+Leave `data-brand` off for Lyra. Load a brand's font in your app. How brands are defined, and how to add one, is in [`spec/brands.md`](spec/brands.md).
+
 ## Components
 
 | Group | Components |

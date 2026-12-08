@@ -51,7 +51,7 @@ Decision (maintainer, 2026-12-07): keep the pale border for now. Documented as a
 OI-01 also covers the Switch (decided 2026-12-07): the off track (`input` on `background`) and the knob against it (`background` on `input`) are below 3:1 in both themes.
 
 ## Rebranding
-Change the Primitive each role points at, or add a mode to Theme. Components do not change.
+See `spec/brands.md`. A brand is a mode of the Figma `Brand` collection; the 27 color roles it owns are listed there. Components do not change.
 
 ## Test
 TOK-COLOR: the harness recomputes every pair above from the resolved values and fails the build below 4.5:1 (text) or 3:1 (control edges, focus ring).

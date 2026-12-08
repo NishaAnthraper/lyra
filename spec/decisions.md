@@ -28,3 +28,7 @@
 | D-24 | Colored toasts use 700 text on 50 (Light) and 300 on 950 (Dark), as `toast-*` roles | The drawn 600 shades failed contrast and had no Dark version. Added to Figma. |
 | D-25 | Calendar underlines today | A quiet cue that does not look like a selection. |
 | D-26 | Date Picker is a button that opens a Calendar | Matches Figma; UI SDK's own date picker is a typed field. |
+| D-27 | A brand is a mode of a Figma `Brand` collection; Theme roles point at it | Light and Dark stay one mechanism, and a new brand is a new mode, not a new copy of every role. |
+| D-28 | A brand is chosen with `data-brand`, next to `data-theme`; Lyra has no attribute | Same mechanism as themes (D-03). Leaving it off keeps today's behavior. |
+| D-29 | A brand may change color roles, the sans font and the radius, nothing else | Components then behave and measure the same in every brand. |
+| D-30 | Where a brand's own colors fail WCAG AA, Lyra's version of the brand changes them and says so in `spec/brands.md` | AA is the floor (P-02). Anthraper Labs needed three changes. |
